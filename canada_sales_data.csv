@@ -1,0 +1,801 @@
+Order_ID,Order_Date,Product_Name,Category,Region,Quantity,Unit_Price,Revenue,Profit
+CA-2023-01593,2023-01-02,Running Shoes,Clothing,Ontario,1,124.07,124.07,58.17
+CA-2023-01694,2023-01-02,Portable Charger 20000mAh,Electronics,Alberta,1,51.5,51.5,23.51
+CA-2023-01068,2023-01-04,Yoga Pants,Clothing,British Columbia,2,60.45,120.9,72.43
+CA-2023-01769,2023-01-05,Bamboo Cutting Board Set,Home & Kitchen,Alberta,1,33.27,33.27,20.12
+CA-2023-01486,2023-01-07,Bamboo Cutting Board Set,Home & Kitchen,Ontario,1,36.32,36.32,20.58
+CA-2023-01263,2023-01-07,Mechanical Keyboard,Electronics,Quebec,2,142.87,285.74,93.13
+CA-2023-01599,2023-01-09,Resistance Band Set,Sports & Outdoors,Quebec,1,24.07,24.07,13.67
+CA-2023-01487,2023-01-10,Thermal Socks 3-Pack,Clothing,Quebec,2,25.07,50.14,31.45
+CA-2023-01798,2023-01-10,Wireless Mouse and Keyboard,Office Supplies,Ontario,3,49.66,148.98,72.54
+CA-2023-01070,2023-01-10,Mechanical Keyboard,Electronics,Quebec,1,156.6,156.6,59.79
+CA-2023-01773,2023-01-15,Mechanical Pencil Set,Office Supplies,Ontario,1,15.23,15.23,9.95
+CA-2023-01046,2023-01-16,Desk Organizer Set,Office Supplies,Ontario,3,28.76,86.28,53.4
+CA-2023-01197,2023-01-16,Collagen Supplements,Beauty & Personal Care,Manitoba,1,35.5,35.5,21.6
+CA-2023-01333,2023-01-17,Running Shoes,Clothing,Ontario,1,114.68,114.68,60.21
+CA-2023-01502,2023-01-17,Monitor Arm Dual,Office Supplies,Ontario,2,90.9,181.8,72.95
+CA-2023-01489,2023-01-17,USB-C Hub 7-Port,Electronics,Quebec,1,40.22,40.22,21.04
+CA-2023-01611,2023-01-18,Hiking Backpack 50L,Sports & Outdoors,Ontario,1,148.77,148.77,63.74
+CA-2023-01324,2023-01-20,Yoga Pants,Clothing,Quebec,3,58.77,176.31,100.15
+CA-2023-01780,2023-01-20,Yoga Pants,Clothing,Ontario,1,58.38,58.38,33.49
+CA-2023-01124,2023-01-21,Camping Tent 4-Person,Sports & Outdoors,Ontario,1,254.3,254.3,101.51
+CA-2023-01729,2023-01-21,Wool Sweater,Clothing,Ontario,2,81.41,162.82,86.46
+CA-2023-01212,2023-01-23,Label Maker,Office Supplies,Ontario,4,39.01,156.04,77.62
+CA-2023-01638,2023-01-25,Denim Jeans,Clothing,British Columbia,1,86.24,86.24,46.42
+CA-2023-01707,2023-01-27,Wool Sweater,Clothing,New Brunswick,2,76.96,153.92,78.74
+CA-2023-01319,2023-01-28,Stand Mixer,Home & Kitchen,Quebec,2,314.93,629.86,183.32
+CA-2023-01003,2023-01-28,Fitness Tracker Band,Sports & Outdoors,Quebec,3,72.32,216.96,85.88
+CA-2023-01117,2023-01-28,Monitor Arm Dual,Office Supplies,Quebec,1,88.56,88.56,38.48
+CA-2023-01203,2023-01-30,Laptop Pro 15,Electronics,Ontario,2,1256.33,2512.66,485.34
+CA-2023-01262,2023-01-30,Smartphone X12,Electronics,Saskatchewan,1,912.95,912.95,134.44
+CA-2023-01622,2023-01-31,Rain Jacket,Clothing,Ontario,1,113.36,113.36,59.59
+CA-2023-01508,2023-01-31,Water Bottle Insulated,Sports & Outdoors,Quebec,2,35.48,70.96,45.32
+CA-2023-01349,2023-02-01,Webcam HD 1080p,Electronics,British Columbia,3,80.94,242.82,96.94
+CA-2023-01002,2023-02-02,4K Monitor 27in,Electronics,Ontario,4,428.42,1713.68,412.44
+CA-2023-01217,2023-02-04,Resistance Band Set,Sports & Outdoors,Ontario,2,23.91,47.82,31.08
+CA-2023-01350,2023-02-05,4K Monitor 27in,Electronics,Alberta,2,442.57,885.14,204.21
+CA-2023-01716,2023-02-05,French Press 1L,Home & Kitchen,Alberta,3,28.86,86.58,52.56
+CA-2023-01307,2023-02-08,Jump Rope Speed,Sports & Outdoors,Ontario,3,20.82,62.46,36.81
+CA-2023-01228,2023-02-08,Thermal Socks 3-Pack,Clothing,Ontario,1,25.29,25.29,16.55
+CA-2023-01424,2023-02-08,Webcam HD 1080p,Electronics,British Columbia,3,77.33,231.99,82.3
+CA-2023-01322,2023-02-09,Thermal Socks 3-Pack,Clothing,British Columbia,1,24.79,24.79,16.88
+CA-2023-01170,2023-02-10,Sticky Notes Bulk Pack,Office Supplies,British Columbia,1,9.89,9.89,5.57
+CA-2023-01055,2023-02-10,Trekking Poles,Sports & Outdoors,British Columbia,4,57.55,230.2,129.21
+CA-2023-01652,2023-02-11,Denim Jeans,Clothing,Ontario,2,91.35,182.7,93.56
+CA-2023-01131,2023-02-12,Rain Jacket,Clothing,British Columbia,1,112.26,112.26,54.52
+CA-2023-01338,2023-02-12,Wool Sweater,Clothing,Quebec,3,83.1,249.3,141.45
+CA-2023-01244,2023-02-14,Jade Roller and Gua Sha,Beauty & Personal Care,Ontario,1,31.29,31.29,21.05
+CA-2023-01627,2023-02-15,Ergonomic Chair,Office Supplies,Ontario,2,389.54,779.08,231.44
+CA-2023-01537,2023-02-15,Trekking Poles,Sports & Outdoors,New Brunswick,2,58.52,117.04,65.01
+CA-2023-01545,2023-02-15,Vitamin C Serum,Beauty & Personal Care,Ontario,1,45.72,45.72,27.85
+CA-2023-01010,2023-02-16,Bicycle Helmet,Sports & Outdoors,Newfoundland,1,81.46,81.46,40.24
+CA-2023-01271,2023-02-16,Toque and Gloves Set,Clothing,Ontario,1,33.97,33.97,17.84
+CA-2023-01588,2023-02-17,Portable Charger 20000mAh,Electronics,Ontario,1,49.13,49.13,21.82
+CA-2023-01326,2023-02-18,Toque and Gloves Set,Clothing,Quebec,1,34.59,34.59,20.78
+CA-2023-01021,2023-02-18,Wireless Mouse and Keyboard,Office Supplies,British Columbia,3,49.28,147.84,61.42
+CA-2023-01784,2023-02-19,Trekking Poles,Sports & Outdoors,Quebec,1,59.14,59.14,31.66
+CA-2023-01783,2023-02-19,Hiking Backpack 50L,Sports & Outdoors,British Columbia,1,145.88,145.88,67.49
+CA-2023-01119,2023-02-21,Denim Jeans,Clothing,Ontario,2,86.42,172.84,93.38
+CA-2023-01660,2023-02-21,Webcam HD 1080p,Electronics,Quebec,3,82.96,248.88,99.61
+CA-2023-01257,2023-02-22,Monitor Arm Dual,Office Supplies,Ontario,1,87.34,87.34,32.77
+CA-2023-01470,2023-02-22,Toque and Gloves Set,Clothing,British Columbia,1,34.04,34.04,18.61
+CA-2023-01154,2023-02-22,Thermal Socks 3-Pack,Clothing,Ontario,1,26.21,26.21,15.85
+CA-2023-01067,2023-02-22,Smartwatch Series 5,Electronics,Alberta,1,311.75,311.75,95.98
+CA-2023-01417,2023-02-23,Tablet Air 10,Electronics,British Columbia,1,497.26,497.26,99.75
+CA-2023-01122,2023-02-23,Sticky Notes Bulk Pack,Office Supplies,Ontario,1,10.44,10.44,5.83
+CA-2023-01506,2023-02-24,4K Monitor 27in,Electronics,Alberta,2,431.13,862.26,186.02
+CA-2023-01765,2023-02-25,Wireless Mouse and Keyboard,Office Supplies,Ontario,1,47.59,47.59,21.32
+CA-2023-01015,2023-02-27,Winter Parka Jacket,Clothing,Alberta,3,181.35,544.05,288.77
+CA-2023-01670,2023-03-01,Reusable Makeup Pads,Beauty & Personal Care,Quebec,3,20.65,61.95,40.29
+CA-2023-01736,2023-03-01,Thermal Socks 3-Pack,Clothing,Ontario,2,24.03,48.06,34.09
+CA-2023-01160,2023-03-03,Yoga Mat Premium,Sports & Outdoors,Nova Scotia,1,41.81,41.81,24.76
+CA-2023-01167,2023-03-03,Smartphone X12,Electronics,British Columbia,4,867.26,3469.04,469.83
+CA-2023-01612,2023-03-03,Label Maker,Office Supplies,Quebec,4,38.78,155.12,75.43
+CA-2023-01245,2023-03-04,Label Maker,Office Supplies,Quebec,1,39.79,39.79,17.62
+CA-2023-01405,2023-03-05,Jade Roller and Gua Sha,Beauty & Personal Care,Ontario,2,28.71,57.42,32.26
+CA-2023-01363,2023-03-09,Thermal Socks 3-Pack,Clothing,Quebec,3,23.8,71.4,44.77
+CA-2023-01254,2023-03-10,Wireless Earbuds,Electronics,Ontario,1,86.26,86.26,37.93
+CA-2023-01448,2023-03-12,Planner 2025,Office Supplies,Ontario,3,25.1,75.3,40.71
+CA-2023-01633,2023-03-12,A4 Printer Paper 500 sheets,Office Supplies,Alberta,2,13.38,26.76,10.48
+CA-2023-01264,2023-03-13,Laptop Pro 15,Electronics,Ontario,4,1143.24,4572.96,777.36
+CA-2023-01596,2023-03-14,Running Shoes,Clothing,Alberta,1,117.57,117.57,61.41
+CA-2023-01608,2023-03-14,Instant Pot 6Qt,Home & Kitchen,Newfoundland,1,128.01,128.01,48.39
+CA-2023-01275,2023-03-15,Instant Pot 6Qt,Home & Kitchen,Quebec,2,131.6,263.2,90.45
+CA-2023-01198,2023-03-18,Non-Stick Pan Set,Home & Kitchen,Ontario,2,67.2,134.4,56.28
+CA-2023-01644,2023-03-18,Hiking Backpack 50L,Sports & Outdoors,Quebec,1,143.68,143.68,67.65
+CA-2023-01348,2023-03-18,Trekking Poles,Sports & Outdoors,Quebec,2,61.17,122.34,65.91
+CA-2023-01794,2023-03-18,Vitamin C Serum,Beauty & Personal Care,Saskatchewan,1,46.52,46.52,27.24
+CA-2023-01658,2023-03-18,Wireless Earbuds,Electronics,Ontario,3,91.74,275.22,110.37
+CA-2023-01129,2023-03-19,Camping Tent 4-Person,Sports & Outdoors,Ontario,2,252.95,505.9,176.91
+CA-2023-01503,2023-03-20,Toque and Gloves Set,Clothing,Ontario,2,36.46,72.92,42.27
+CA-2023-01290,2023-03-20,Yoga Mat Premium,Sports & Outdoors,British Columbia,4,38.97,155.88,88.41
+CA-2023-01276,2023-03-21,Monitor Arm Dual,Office Supplies,Quebec,2,88.14,176.28,76.84
+CA-2023-01413,2023-03-22,Thermal Socks 3-Pack,Clothing,British Columbia,2,25.3,50.6,33.76
+CA-2023-01494,2023-03-22,Rain Jacket,Clothing,Quebec,2,114.69,229.38,115.12
+CA-2023-01053,2023-03-24,Standing Desk Converter,Office Supplies,British Columbia,1,243.94,243.94,80.56
+CA-2023-01373,2023-03-25,Webcam HD 1080p,Electronics,Ontario,1,77.7,77.7,26.76
+CA-2023-01439,2023-03-25,French Press 1L,Home & Kitchen,British Columbia,1,31.1,31.1,18.92
+CA-2023-01118,2023-03-27,Resistance Band Set,Sports & Outdoors,Manitoba,1,25.62,25.62,16.69
+CA-2023-01542,2023-03-29,Mechanical Keyboard,Electronics,Ontario,2,143.56,287.12,90.69
+CA-2023-01137,2023-03-30,Thermal Socks 3-Pack,Clothing,Ontario,2,23.88,47.76,28.68
+CA-2023-01571,2023-03-31,Air Fryer XL,Home & Kitchen,Alberta,1,100.54,100.54,39.99
+CA-2023-01358,2023-03-31,Essential Oil Diffuser,Beauty & Personal Care,British Columbia,1,49.0,49.0,26.54
+CA-2023-01279,2023-04-01,Air Fryer XL,Home & Kitchen,Ontario,4,99.24,396.96,136.44
+CA-2023-01318,2023-04-04,Desk Organizer Set,Office Supplies,Alberta,2,31.31,62.62,38.49
+CA-2023-01443,2023-04-04,Planner 2025,Office Supplies,Alberta,3,26.18,78.54,46.25
+CA-2023-01709,2023-04-04,Trekking Poles,Sports & Outdoors,Ontario,3,62.64,187.92,101.01
+CA-2023-01171,2023-04-04,Toque and Gloves Set,Clothing,British Columbia,1,36.26,36.26,22.92
+CA-2023-01496,2023-04-06,Stand Mixer,Home & Kitchen,Quebec,1,300.62,300.62,92.42
+CA-2023-01303,2023-04-06,Trekking Poles,Sports & Outdoors,Quebec,1,62.23,62.23,33.86
+CA-2023-01544,2023-04-10,Knife Block Set,Home & Kitchen,Ontario,1,88.64,88.64,46.75
+CA-2023-01321,2023-04-12,Sticky Notes Bulk Pack,Office Supplies,Alberta,2,10.36,20.72,12.5
+CA-2023-01796,2023-04-13,Electric Toothbrush,Beauty & Personal Care,Alberta,2,69.01,138.02,65.84
+CA-2023-01306,2023-04-14,French Press 1L,Home & Kitchen,Alberta,4,29.03,116.12,70.62
+CA-2023-01011,2023-04-14,Knife Block Set,Home & Kitchen,British Columbia,2,86.59,173.18,86.51
+CA-2023-01696,2023-04-14,Monitor Arm Dual,Office Supplies,British Columbia,1,86.27,86.27,35.32
+CA-2023-01006,2023-04-15,Wireless Earbuds,Electronics,Quebec,2,88.12,176.24,68.61
+CA-2023-01001,2023-04-15,Fitness Tracker Band,Sports & Outdoors,Ontario,3,67.58,202.74,79.29
+CA-2023-01597,2023-04-16,Wool Sweater,Clothing,Ontario,1,78.06,78.06,40.02
+CA-2023-01294,2023-04-16,Essential Oil Diffuser,Beauty & Personal Care,Newfoundland,1,47.65,47.65,23.6
+CA-2023-01515,2023-04-16,Tablet Air 10,Electronics,Quebec,4,490.58,1962.32,392.95
+CA-2023-01690,2023-04-17,Wireless Mouse and Keyboard,Office Supplies,Ontario,1,48.19,48.19,20.72
+CA-2023-01640,2023-04-17,Flannel Shirt,Clothing,Quebec,1,52.41,52.41,29.79
+CA-2023-01133,2023-04-19,Robot Vacuum,Home & Kitchen,British Columbia,2,367.0,734.0,215.93
+CA-2023-01724,2023-04-19,Yoga Mat Premium,Sports & Outdoors,Alberta,4,39.49,157.96,85.51
+CA-2023-01492,2023-04-20,Mechanical Pencil Set,Office Supplies,Ontario,1,14.39,14.39,8.83
+CA-2023-01225,2023-04-21,Water Bottle Insulated,Sports & Outdoors,Ontario,5,34.58,172.9,104.64
+CA-2023-01387,2023-04-21,Non-Stick Pan Set,Home & Kitchen,British Columbia,3,67.49,202.47,91.09
+CA-2023-01259,2023-04-21,Baseball Cap,Clothing,Quebec,2,30.82,61.64,37.86
+CA-2023-01043,2023-04-22,Flannel Shirt,Clothing,Quebec,1,52.42,52.42,27.34
+CA-2023-01648,2023-04-22,Mechanical Keyboard,Electronics,Quebec,1,149.9,149.9,55.91
+CA-2023-01536,2023-04-22,Essential Oil Diffuser,Beauty & Personal Care,Ontario,4,50.93,203.72,104.61
+CA-2023-01270,2023-04-24,Toque and Gloves Set,Clothing,Quebec,2,33.29,66.58,35.42
+CA-2023-01025,2023-04-25,Yoga Pants,Clothing,Quebec,3,57.71,173.13,108.31
+CA-2023-01455,2023-04-26,Smartwatch Series 5,Electronics,British Columbia,2,296.4,592.8,174.24
+CA-2023-01242,2023-04-27,Reusable Makeup Pads,Beauty & Personal Care,Quebec,2,20.4,40.8,25.82
+CA-2023-01221,2023-04-28,Air Fryer XL,Home & Kitchen,Ontario,1,98.58,98.58,40.29
+CA-2023-01085,2023-04-29,Silicone Baking Mat,Home & Kitchen,Ontario,1,19.92,19.92,13.06
+CA-2023-01178,2023-04-29,Label Maker,Office Supplies,Manitoba,1,38.76,38.76,16.9
+CA-2023-01708,2023-04-29,Rain Jacket,Clothing,Quebec,2,105.37,210.74,108.45
+CA-2023-01619,2023-05-03,Mechanical Keyboard,Electronics,British Columbia,1,149.36,149.36,52.12
+CA-2023-01595,2023-05-04,Label Maker,Office Supplies,British Columbia,4,39.33,157.32,68.36
+CA-2023-01656,2023-05-05,4K Monitor 27in,Electronics,Ontario,3,435.36,1306.08,307.78
+CA-2023-01380,2023-05-06,Flannel Shirt,Clothing,Ontario,1,48.49,48.49,26.62
+CA-2023-01224,2023-05-07,Non-Stick Pan Set,Home & Kitchen,British Columbia,2,68.12,136.24,66.21
+CA-2023-01008,2023-05-08,Label Maker,Office Supplies,Ontario,2,40.36,80.72,35.23
+CA-2023-01367,2023-05-08,Non-Stick Pan Set,Home & Kitchen,Ontario,1,71.35,71.35,30.31
+CA-2023-01151,2023-05-10,Winter Parka Jacket,Clothing,Quebec,1,197.8,197.8,115.81
+CA-2023-01687,2023-05-11,Laptop Pro 15,Electronics,Nova Scotia,4,1254.05,5016.2,921.09
+CA-2023-01659,2023-05-12,Tablet Air 10,Electronics,Ontario,3,490.26,1470.78,277.25
+CA-2023-01391,2023-05-12,Label Maker,Office Supplies,Quebec,2,39.58,79.16,35.21
+CA-2023-01274,2023-05-13,Bamboo Cutting Board Set,Home & Kitchen,Quebec,2,35.31,70.62,37.04
+CA-2023-01771,2023-05-13,Trekking Poles,Sports & Outdoors,Quebec,3,61.42,184.26,102.22
+CA-2023-01587,2023-05-14,Water Bottle Insulated,Sports & Outdoors,Alberta,1,36.0,36.0,21.67
+CA-2023-01240,2023-05-15,4K Monitor 27in,Electronics,British Columbia,2,428.31,856.62,202.48
+CA-2023-01444,2023-05-16,Knife Block Set,Home & Kitchen,Quebec,4,90.59,362.36,189.82
+CA-2023-01609,2023-05-16,Silicone Baking Mat,Home & Kitchen,Quebec,5,19.03,95.15,63.87
+CA-2023-01451,2023-05-17,Ski Goggles Pro,Sports & Outdoors,Ontario,4,87.63,350.52,163.98
+CA-2023-01577,2023-05-19,Label Maker,Office Supplies,Saskatchewan,2,39.78,79.56,39.88
+CA-2023-01562,2023-05-20,Smartwatch Series 5,Electronics,New Brunswick,4,290.31,1161.24,351.51
+CA-2023-01603,2023-05-24,Running Shoes,Clothing,Ontario,4,125.47,501.88,220.13
+CA-2023-01459,2023-05-24,Non-Stick Pan Set,Home & Kitchen,Ontario,4,66.91,267.64,130.9
+CA-2023-01395,2023-05-24,Toque and Gloves Set,Clothing,Ontario,4,33.42,133.68,78.17
+CA-2023-01676,2023-05-26,Camping Tent 4-Person,Sports & Outdoors,Alberta,4,259.8,1039.2,370.04
+CA-2023-01641,2023-05-26,Vitamin C Serum,Beauty & Personal Care,Ontario,2,45.6,91.2,55.32
+CA-2023-01018,2023-05-27,Flannel Shirt,Clothing,Alberta,4,47.86,191.44,115.55
+CA-2023-01767,2023-05-27,Yoga Pants,Clothing,Alberta,4,58.79,235.16,137.11
+CA-2023-01727,2023-05-28,Trekking Poles,Sports & Outdoors,Ontario,3,60.86,182.58,97.54
+CA-2023-01479,2023-05-30,USB-C Hub 7-Port,Electronics,Nova Scotia,5,40.37,201.85,100.86
+CA-2023-01717,2023-05-31,Portable Charger 20000mAh,Electronics,Ontario,1,49.21,49.21,23.16
+CA-2023-01100,2023-06-01,Hiking Backpack 50L,Sports & Outdoors,Manitoba,1,149.6,149.6,61.91
+CA-2023-01191,2023-06-02,Knife Block Set,Home & Kitchen,Ontario,4,85.67,342.68,165.24
+CA-2023-01300,2023-06-03,Toque and Gloves Set,Clothing,British Columbia,3,34.19,102.57,60.56
+CA-2023-01287,2023-06-04,Knife Block Set,Home & Kitchen,Quebec,3,87.07,261.21,141.43
+CA-2023-01156,2023-06-05,Webcam HD 1080p,Electronics,Nova Scotia,1,79.31,79.31,28.77
+CA-2023-01437,2023-06-06,Silicone Baking Mat,Home & Kitchen,Quebec,5,20.38,101.9,70.71
+CA-2023-01284,2023-06-06,Vitamin C Serum,Beauty & Personal Care,Ontario,3,43.97,131.91,86.67
+CA-2023-01308,2023-06-07,Webcam HD 1080p,Electronics,Alberta,1,83.38,83.38,34.67
+CA-2023-01050,2023-06-08,4K Monitor 27in,Electronics,New Brunswick,3,458.58,1375.74,295.81
+CA-2023-01267,2023-06-09,Webcam HD 1080p,Electronics,Ontario,1,76.79,76.79,27.68
+CA-2023-01702,2023-06-10,Tablet Air 10,Electronics,Ontario,1,516.18,516.18,112.63
+CA-2023-01651,2023-06-11,Skincare Gift Set,Beauty & Personal Care,Alberta,4,77.13,308.52,164.53
+CA-2023-01699,2023-06-14,Jade Roller and Gua Sha,Beauty & Personal Care,Nova Scotia,1,31.47,31.47,18.07
+CA-2023-01069,2023-06-15,Jade Roller and Gua Sha,Beauty & Personal Care,British Columbia,5,29.08,145.4,94.16
+CA-2023-01075,2023-06-16,Wireless Mouse and Keyboard,Office Supplies,Manitoba,1,52.17,52.17,24.4
+CA-2023-01697,2023-06-16,Instant Pot 6Qt,Home & Kitchen,Ontario,3,124.97,374.91,127.16
+CA-2023-01012,2023-06-16,Flannel Shirt,Clothing,British Columbia,1,49.05,49.05,27.09
+CA-2023-01427,2023-06-16,Skincare Gift Set,Beauty & Personal Care,British Columbia,1,80.67,80.67,47.64
+CA-2023-01116,2023-06-19,Wireless Mouse and Keyboard,Office Supplies,Newfoundland,4,49.35,197.4,93.74
+CA-2023-01625,2023-06-20,Wool Sweater,Clothing,Alberta,4,82.04,328.16,171.3
+CA-2023-01621,2023-06-20,Wool Sweater,Clothing,Alberta,1,81.2,81.2,42.61
+CA-2023-01346,2023-06-20,Ski Goggles Pro,Sports & Outdoors,Quebec,3,87.89,263.67,136.15
+CA-2023-01776,2023-06-21,Laptop Pro 15,Electronics,Ontario,2,1181.85,2363.7,392.36
+CA-2023-01126,2023-06-21,Yoga Mat Premium,Sports & Outdoors,Alberta,1,38.22,38.22,22.39
+CA-2023-01205,2023-06-24,Webcam HD 1080p,Electronics,Manitoba,4,83.42,333.68,128.24
+CA-2023-01241,2023-06-28,Yoga Pants,Clothing,Alberta,4,62.58,250.32,152.15
+CA-2023-01654,2023-06-28,Smartwatch Series 5,Electronics,Alberta,4,304.01,1216.04,337.54
+CA-2023-01429,2023-06-29,Trekking Poles,Sports & Outdoors,Alberta,4,60.18,240.72,136.1
+CA-2023-01422,2023-06-29,Coffee Maker Deluxe,Home & Kitchen,Nova Scotia,1,78.69,78.69,33.55
+CA-2023-01674,2023-06-30,Denim Jeans,Clothing,Alberta,3,88.17,264.51,126.96
+CA-2023-01680,2023-07-01,Sticky Notes Bulk Pack,Office Supplies,Ontario,2,10.37,20.74,11.57
+CA-2023-01083,2023-07-02,Bicycle Helmet,Sports & Outdoors,Ontario,4,83.11,332.44,160.83
+CA-2023-01076,2023-07-03,Essential Oil Diffuser,Beauty & Personal Care,Alberta,2,50.56,101.12,57.74
+CA-2023-01632,2023-07-03,Baseball Cap,Clothing,Newfoundland,3,30.22,90.66,57.72
+CA-2023-01344,2023-07-04,Robot Vacuum,Home & Kitchen,Ontario,2,349.31,698.62,199.23
+CA-2023-01529,2023-07-04,Fitness Tracker Band,Sports & Outdoors,Ontario,3,73.32,219.96,97.95
+CA-2023-01449,2023-07-04,Collagen Supplements,Beauty & Personal Care,Quebec,3,34.38,103.14,60.23
+CA-2023-01758,2023-07-05,Thermal Socks 3-Pack,Clothing,Ontario,2,25.02,50.04,32.48
+CA-2023-01559,2023-07-10,French Press 1L,Home & Kitchen,British Columbia,1,29.35,29.35,18.72
+CA-2023-01552,2023-07-11,Flannel Shirt,Clothing,Quebec,2,52.39,104.78,58.8
+CA-2023-01662,2023-07-11,Thermal Socks 3-Pack,Clothing,Manitoba,1,25.42,25.42,16.72
+CA-2023-01514,2023-07-11,French Press 1L,Home & Kitchen,Quebec,3,31.39,94.17,55.74
+CA-2023-01471,2023-07-12,Nail Care Kit,Beauty & Personal Care,British Columbia,4,25.27,101.08,64.53
+CA-2023-01732,2023-07-12,Stand Mixer,Home & Kitchen,Alberta,4,300.15,1200.6,393.61
+CA-2023-01606,2023-07-13,Skincare Gift Set,Beauty & Personal Care,British Columbia,2,79.59,159.18,92.39
+CA-2023-01234,2023-07-14,Planner 2025,Office Supplies,Ontario,1,25.73,25.73,14.36
+CA-2023-01403,2023-07-15,Tablet Air 10,Electronics,Quebec,3,502.76,1508.28,314.88
+CA-2023-01148,2023-07-16,Thermal Socks 3-Pack,Clothing,Ontario,3,26.18,78.54,56.02
+CA-2023-01305,2023-07-16,Yoga Pants,Clothing,Ontario,3,58.49,175.47,105.06
+CA-2023-01099,2023-07-19,Collagen Supplements,Beauty & Personal Care,Quebec,2,34.49,68.98,43.52
+CA-2023-01550,2023-07-22,Stand Mixer,Home & Kitchen,Quebec,2,304.31,608.62,183.69
+CA-2023-01097,2023-07-23,Laptop Pro 15,Electronics,Ontario,3,1254.57,3763.71,709.7
+CA-2023-01357,2023-07-24,Wireless Earbuds,Electronics,Quebec,4,91.18,364.72,158.49
+CA-2023-01314,2023-07-24,Hair Dryer Pro,Beauty & Personal Care,Manitoba,1,90.35,90.35,43.02
+CA-2023-01790,2023-07-26,Rain Jacket,Clothing,Ontario,1,107.48,107.48,56.93
+CA-2023-01181,2023-07-28,Yoga Pants,Clothing,Saskatchewan,2,60.01,120.02,74.75
+CA-2023-01478,2023-07-28,Rain Jacket,Clothing,Ontario,2,107.04,214.08,110.99
+CA-2023-01551,2023-07-30,Running Shoes,Clothing,British Columbia,4,114.49,457.96,240.42
+CA-2023-01574,2023-07-31,Nail Care Kit,Beauty & Personal Care,Quebec,2,26.13,52.26,33.07
+CA-2023-01237,2023-08-01,Camping Tent 4-Person,Sports & Outdoors,Ontario,2,243.79,487.58,179.56
+CA-2023-01572,2023-08-03,Nail Care Kit,Beauty & Personal Care,British Columbia,3,24.63,73.89,50.75
+CA-2023-01693,2023-08-03,Running Shoes,Clothing,Quebec,1,116.47,116.47,56.09
+CA-2023-01718,2023-08-05,Hair Dryer Pro,Beauty & Personal Care,Ontario,1,91.72,91.72,40.7
+CA-2023-01473,2023-08-05,Standing Desk Converter,Office Supplies,Alberta,3,258.06,774.18,243.96
+CA-2023-01017,2023-08-06,Trekking Poles,Sports & Outdoors,Manitoba,3,58.68,176.04,92.32
+CA-2023-01414,2023-08-08,Baseball Cap,Clothing,Ontario,4,30.64,122.56,82.2
+CA-2023-01039,2023-08-08,Silicone Baking Mat,Home & Kitchen,British Columbia,1,19.72,19.72,14.03
+CA-2023-01385,2023-08-09,Hiking Backpack 50L,Sports & Outdoors,Ontario,2,152.91,305.82,147.53
+CA-2023-01265,2023-08-09,Thermal Socks 3-Pack,Clothing,Ontario,3,24.32,72.96,49.05
+CA-2023-01232,2023-08-11,Bamboo Cutting Board Set,Home & Kitchen,Alberta,1,34.44,34.44,20.16
+CA-2023-01472,2023-08-11,Robot Vacuum,Home & Kitchen,Ontario,1,359.81,359.81,96.21
+CA-2023-01601,2023-08-11,Wireless Earbuds,Electronics,Ontario,1,92.38,92.38,34.43
+CA-2023-01215,2023-08-13,Jump Rope Speed,Sports & Outdoors,Ontario,1,20.65,20.65,14.67
+CA-2023-01281,2023-08-15,Yoga Pants,Clothing,Ontario,1,57.83,57.83,37.02
+CA-2023-01745,2023-08-18,Wool Sweater,Clothing,British Columbia,2,80.45,160.9,81.11
+CA-2023-01409,2023-08-19,A4 Printer Paper 500 sheets,Office Supplies,Alberta,1,13.47,13.47,5.47
+CA-2023-01166,2023-08-19,Bicycle Helmet,Sports & Outdoors,Alberta,1,81.62,81.62,38.47
+CA-2023-01158,2023-08-20,Collagen Supplements,Beauty & Personal Care,Quebec,3,35.93,107.79,70.43
+CA-2023-01150,2023-08-21,Wool Sweater,Clothing,Ontario,4,81.47,325.88,158.02
+CA-2023-01454,2023-08-24,Denim Jeans,Clothing,Ontario,1,85.72,85.72,41.5
+CA-2023-01671,2023-08-27,Standing Desk Converter,Office Supplies,Ontario,2,259.31,518.62,153.1
+CA-2023-01678,2023-08-27,Hiking Backpack 50L,Sports & Outdoors,Quebec,1,143.45,143.45,68.83
+CA-2023-01647,2023-08-28,4K Monitor 27in,Electronics,Ontario,5,448.69,2243.45,525.31
+CA-2023-01432,2023-08-30,Non-Stick Pan Set,Home & Kitchen,Nova Scotia,3,69.67,209.01,94.35
+CA-2023-01283,2023-08-30,Smartphone X12,Electronics,Ontario,4,856.65,3426.6,556.58
+CA-2023-01645,2023-08-31,Denim Jeans,Clothing,Saskatchewan,3,87.18,261.54,140.14
+CA-2023-01211,2023-08-31,Robot Vacuum,Home & Kitchen,British Columbia,2,344.27,688.54,178.69
+CA-2023-01361,2023-08-31,Electric Toothbrush,Beauty & Personal Care,Quebec,3,73.3,219.9,120.26
+CA-2023-01691,2023-09-01,Denim Jeans,Clothing,Ontario,1,94.23,94.23,45.53
+CA-2023-01057,2023-09-02,Yoga Pants,Clothing,British Columbia,3,61.35,184.05,119.2
+CA-2023-01617,2023-09-02,Wireless Earbuds,Electronics,Saskatchewan,1,93.23,93.23,38.95
+CA-2023-01183,2023-09-03,Skincare Gift Set,Beauty & Personal Care,Quebec,4,76.48,305.92,160.75
+CA-2023-01030,2023-09-03,Webcam HD 1080p,Electronics,Nova Scotia,1,77.82,77.82,27.07
+CA-2023-01416,2023-09-03,Baseball Cap,Clothing,Ontario,1,29.23,29.23,19.47
+CA-2023-01752,2023-09-04,Monitor Arm Dual,Office Supplies,Quebec,3,86.67,260.01,110.05
+CA-2023-01456,2023-09-04,Running Shoes,Clothing,British Columbia,4,121.28,485.12,245.19
+CA-2023-01328,2023-09-05,Skincare Gift Set,Beauty & Personal Care,Quebec,5,83.55,417.75,228.26
+CA-2023-01474,2023-09-06,Camping Tent 4-Person,Sports & Outdoors,Quebec,1,253.09,253.09,95.25
+CA-2023-01236,2023-09-07,Monitor Arm Dual,Office Supplies,Ontario,5,91.74,458.7,185.05
+CA-2023-01187,2023-09-07,Coffee Maker Deluxe,Home & Kitchen,Quebec,5,76.28,381.4,145.01
+CA-2023-01579,2023-09-11,Collagen Supplements,Beauty & Personal Care,Quebec,5,35.67,178.35,96.38
+CA-2023-01157,2023-09-12,Smartwatch Series 5,Electronics,British Columbia,5,286.68,1433.4,461.39
+CA-2023-01102,2023-09-13,Standing Desk Converter,Office Supplies,Quebec,3,247.45,742.35,243.06
+CA-2023-01354,2023-09-13,Ergonomic Chair,Office Supplies,Alberta,3,405.35,1216.05,367.73
+CA-2023-01666,2023-09-13,Fitness Tracker Band,Sports & Outdoors,Alberta,3,71.67,215.01,97.86
+CA-2023-01239,2023-09-14,Vitamin C Serum,Beauty & Personal Care,British Columbia,1,43.43,43.43,28.72
+CA-2023-01591,2023-09-14,Mechanical Keyboard,Electronics,Ontario,3,152.13,456.39,157.22
+CA-2023-01369,2023-09-14,USB-C Hub 7-Port,Electronics,Ontario,2,41.79,83.58,38.87
+CA-2023-01521,2023-09-15,Planner 2025,Office Supplies,British Columbia,1,25.01,25.01,16.5
+CA-2023-01121,2023-09-16,Planner 2025,Office Supplies,Ontario,4,24.71,98.84,53.5
+CA-2023-01532,2023-09-16,Trekking Poles,Sports & Outdoors,Alberta,1,57.89,57.89,29.05
+CA-2023-01446,2023-09-18,Beard Trimmer Kit,Beauty & Personal Care,British Columbia,1,61.84,61.84,31.24
+CA-2023-01482,2023-09-21,Reusable Makeup Pads,Beauty & Personal Care,New Brunswick,3,19.54,58.62,36.51
+CA-2023-01754,2023-09-23,Label Maker,Office Supplies,Quebec,1,41.77,41.77,18.64
+CA-2023-01751,2023-09-25,Bicycle Helmet,Sports & Outdoors,Ontario,3,83.27,249.81,130.45
+CA-2023-01698,2023-09-25,Standing Desk Converter,Office Supplies,Ontario,4,249.83,999.32,332.72
+CA-2023-01623,2023-09-27,Nail Care Kit,Beauty & Personal Care,British Columbia,3,23.87,71.61,49.21
+CA-2023-01711,2023-09-27,Wool Sweater,Clothing,Quebec,2,81.08,162.16,91.29
+CA-2023-01019,2023-09-27,Collagen Supplements,Beauty & Personal Care,Manitoba,3,35.94,107.82,60.79
+CA-2023-01064,2023-09-28,Wireless Earbuds,Electronics,Alberta,2,91.41,182.82,74.13
+CA-2023-01060,2023-09-29,Tablet Air 10,Electronics,Manitoba,1,475.24,475.24,88.6
+CA-2023-01672,2023-09-30,Instant Pot 6Qt,Home & Kitchen,Alberta,2,124.75,249.5,82.82
+CA-2023-01343,2023-10-01,Collagen Supplements,Beauty & Personal Care,Ontario,5,35.63,178.15,97.83
+CA-2023-01586,2023-10-02,Wool Sweater,Clothing,Ontario,4,82.27,329.08,178.23
+CA-2023-01016,2023-10-02,Webcam HD 1080p,Electronics,Manitoba,2,82.62,165.24,60.99
+CA-2023-01146,2023-10-05,Flannel Shirt,Clothing,Ontario,3,48.88,146.64,75.62
+CA-2023-01169,2023-10-06,Knife Block Set,Home & Kitchen,Quebec,4,93.63,374.52,181.58
+CA-2023-01268,2023-10-06,Stand Mixer,Home & Kitchen,Quebec,4,309.9,1239.6,364.23
+CA-2023-01065,2023-10-06,Flannel Shirt,Clothing,British Columbia,2,47.96,95.92,51.36
+CA-2023-01317,2023-10-07,French Press 1L,Home & Kitchen,Ontario,4,31.1,124.4,67.49
+CA-2023-01411,2023-10-08,Toque and Gloves Set,Clothing,British Columbia,3,36.39,109.17,62.33
+CA-2023-01288,2023-10-09,Ski Goggles Pro,Sports & Outdoors,Quebec,2,90.16,180.32,78.71
+CA-2023-01107,2023-10-09,Non-Stick Pan Set,Home & Kitchen,Ontario,2,73.07,146.14,66.76
+CA-2023-01520,2023-10-10,Knife Block Set,Home & Kitchen,Alberta,2,91.72,183.44,83.69
+CA-2023-01313,2023-10-16,Jade Roller and Gua Sha,Beauty & Personal Care,Quebec,1,29.51,29.51,19.12
+CA-2023-01297,2023-10-17,Robot Vacuum,Home & Kitchen,British Columbia,1,336.22,336.22,86.14
+CA-2023-01190,2023-10-17,Nail Care Kit,Beauty & Personal Care,British Columbia,3,24.41,73.23,46.43
+CA-2023-01425,2023-10-19,French Press 1L,Home & Kitchen,Quebec,2,28.6,57.2,35.94
+CA-2023-01049,2023-10-20,French Press 1L,Home & Kitchen,British Columbia,3,30.03,90.09,51.1
+CA-2023-01214,2023-10-21,Beard Trimmer Kit,Beauty & Personal Care,British Columbia,1,59.08,59.08,30.79
+CA-2023-01420,2023-10-22,Winter Parka Jacket,Clothing,Saskatchewan,1,195.19,195.19,99.43
+CA-2023-01208,2023-10-22,Resistance Band Set,Sports & Outdoors,Ontario,2,24.03,48.06,30.46
+CA-2023-01168,2023-10-23,Knife Block Set,Home & Kitchen,British Columbia,4,89.02,356.08,175.81
+CA-2023-01576,2023-10-24,Fitness Tracker Band,Sports & Outdoors,Newfoundland,1,73.46,73.46,30.04
+CA-2023-01375,2023-10-24,Bicycle Helmet,Sports & Outdoors,Quebec,4,83.74,334.96,156.95
+CA-2023-01381,2023-10-25,Monitor Arm Dual,Office Supplies,Quebec,2,86.07,172.14,69.98
+CA-2023-01635,2023-10-26,Bicycle Helmet,Sports & Outdoors,Alberta,2,82.34,164.68,79.32
+CA-2023-01565,2023-10-27,4K Monitor 27in,Electronics,Quebec,1,450.25,450.25,105.8
+CA-2023-01706,2023-10-29,Monitor Arm Dual,Office Supplies,Quebec,1,89.6,89.6,34.9
+CA-2023-01762,2023-10-29,Air Fryer XL,Home & Kitchen,Quebec,4,103.53,414.12,155.45
+CA-2023-01159,2023-11-01,Label Maker,Office Supplies,Ontario,6,41.39,248.34,113.18
+CA-2023-01704,2023-11-01,Winter Parka Jacket,Clothing,Quebec,6,185.38,1112.28,557.86
+CA-2023-01376,2023-11-01,Instant Pot 6Qt,Home & Kitchen,Ontario,5,133.51,667.55,249.75
+CA-2023-01570,2023-11-01,Ergonomic Chair,Office Supplies,Quebec,3,411.99,1235.97,348.84
+CA-2023-01453,2023-11-02,French Press 1L,Home & Kitchen,Quebec,5,29.63,148.15,95.35
+CA-2023-01063,2023-11-03,Standing Desk Converter,Office Supplies,Nova Scotia,2,245.63,491.26,164.95
+CA-2023-01466,2023-11-04,Wireless Mouse and Keyboard,Office Supplies,Alberta,1,50.33,50.33,21.55
+CA-2023-01089,2023-11-04,Stand Mixer,Home & Kitchen,Ontario,3,303.68,911.04,250.65
+CA-2023-01786,2023-11-05,Air Fryer XL,Home & Kitchen,British Columbia,2,100.85,201.7,78.56
+CA-2023-01519,2023-11-05,Yoga Pants,Clothing,Ontario,5,57.34,286.7,178.73
+CA-2023-01272,2023-11-05,Wireless Mouse and Keyboard,Office Supplies,Alberta,3,49.6,148.8,72.22
+CA-2023-01210,2023-11-06,Smartwatch Series 5,Electronics,Alberta,1,300.97,300.97,82.2
+CA-2023-01557,2023-11-09,Tablet Air 10,Electronics,British Columbia,5,522.14,2610.7,495.06
+CA-2023-01399,2023-11-12,Electric Toothbrush,Beauty & Personal Care,British Columbia,3,70.17,210.51,110.13
+CA-2023-01311,2023-11-13,Planner 2025,Office Supplies,Saskatchewan,2,23.83,47.66,29.15
+CA-2023-01301,2023-11-14,Label Maker,Office Supplies,Ontario,1,39.43,39.43,17.38
+CA-2023-01302,2023-11-14,Ski Goggles Pro,Sports & Outdoors,Alberta,6,87.16,522.96,253.12
+CA-2023-01734,2023-11-15,Collagen Supplements,Beauty & Personal Care,Ontario,6,33.8,202.8,110.08
+CA-2023-01127,2023-11-15,Laptop Pro 15,Electronics,Saskatchewan,5,1192.97,5964.85,1156.93
+CA-2023-01775,2023-11-16,Smartwatch Series 5,Electronics,Quebec,4,287.32,1149.28,338.41
+CA-2023-01266,2023-11-16,Nail Care Kit,Beauty & Personal Care,British Columbia,1,25.37,25.37,15.63
+CA-2023-01147,2023-11-20,USB-C Hub 7-Port,Electronics,Nova Scotia,2,39.84,79.68,38.67
+CA-2023-01689,2023-11-22,Monitor Arm Dual,Office Supplies,Ontario,7,87.78,614.46,238.99
+CA-2023-01460,2023-11-23,Ski Goggles Pro,Sports & Outdoors,Ontario,2,89.86,179.72,82.07
+CA-2023-01669,2023-11-23,Hiking Backpack 50L,Sports & Outdoors,Manitoba,3,142.76,428.28,210.57
+CA-2023-01378,2023-11-23,Essential Oil Diffuser,Beauty & Personal Care,New Brunswick,2,51.47,102.94,53.33
+CA-2023-01108,2023-11-24,Standing Desk Converter,Office Supplies,Ontario,3,248.95,746.85,241.17
+CA-2023-01720,2023-11-24,Standing Desk Converter,Office Supplies,Ontario,6,248.65,1491.9,505.9
+CA-2023-01731,2023-11-25,Rain Jacket,Clothing,British Columbia,1,112.06,112.06,55.12
+CA-2023-01247,2023-11-26,Yoga Mat Premium,Sports & Outdoors,Ontario,6,38.21,229.26,128.59
+CA-2023-01029,2023-11-28,Air Fryer XL,Home & Kitchen,Saskatchewan,3,104.07,312.21,112.69
+CA-2023-01278,2023-11-29,Webcam HD 1080p,Electronics,Quebec,3,83.15,249.45,100.48
+CA-2023-01139,2023-11-29,4K Monitor 27in,Electronics,Quebec,3,470.79,1412.37,302.95
+CA-2023-01218,2023-12-01,Hair Dryer Pro,Beauty & Personal Care,Ontario,7,86.75,607.25,289.4
+CA-2023-01583,2023-12-02,Yoga Mat Premium,Sports & Outdoors,Alberta,5,40.23,201.15,119.08
+CA-2023-01226,2023-12-02,Desk Organizer Set,Office Supplies,British Columbia,5,28.84,144.2,90.99
+CA-2023-01634,2023-12-02,Portable Charger 20000mAh,Electronics,Ontario,2,48.28,96.56,45.15
+CA-2023-01273,2023-12-02,Portable Charger 20000mAh,Electronics,Alberta,2,51.58,103.16,44.95
+CA-2023-01430,2023-12-02,Wireless Earbuds,Electronics,Ontario,3,88.34,265.02,106.16
+CA-2023-01382,2023-12-02,Sticky Notes Bulk Pack,Office Supplies,Ontario,3,9.8,29.4,16.03
+CA-2023-01176,2023-12-04,Knife Block Set,Home & Kitchen,Ontario,5,87.13,435.65,211.1
+CA-2023-01792,2023-12-05,Winter Parka Jacket,Clothing,British Columbia,1,194.71,194.71,103.18
+CA-2023-01038,2023-12-05,4K Monitor 27in,Electronics,Ontario,5,450.84,2254.2,516.06
+CA-2023-01110,2023-12-05,Stand Mixer,Home & Kitchen,Ontario,5,287.13,1435.65,415.1
+CA-2023-01082,2023-12-06,Standing Desk Converter,Office Supplies,Manitoba,4,255.04,1020.16,345.76
+CA-2023-01679,2023-12-06,Desk Organizer Set,Office Supplies,Alberta,4,30.29,121.16,64.86
+CA-2023-01196,2023-12-06,Planner 2025,Office Supplies,Ontario,5,24.45,122.25,71.34
+CA-2023-01523,2023-12-07,Label Maker,Office Supplies,Alberta,4,40.1,160.4,75.85
+CA-2023-01768,2023-12-07,Resistance Band Set,Sports & Outdoors,Ontario,1,24.27,24.27,16.42
+CA-2023-01639,2023-12-10,Smartwatch Series 5,Electronics,Alberta,3,309.1,927.3,278.48
+CA-2023-01096,2023-12-10,4K Monitor 27in,Electronics,British Columbia,3,457.2,1371.6,288.47
+CA-2023-01120,2023-12-12,Collagen Supplements,Beauty & Personal Care,Ontario,6,34.36,206.16,133.48
+CA-2023-01372,2023-12-12,Monitor Arm Dual,Office Supplies,Ontario,1,93.54,93.54,35.4
+CA-2023-01428,2023-12-12,Nail Care Kit,Beauty & Personal Care,British Columbia,2,24.41,48.82,28.92
+CA-2023-01700,2023-12-13,Jump Rope Speed,Sports & Outdoors,Manitoba,1,19.83,19.83,12.66
+CA-2023-01140,2023-12-15,Toque and Gloves Set,Clothing,British Columbia,4,34.02,136.08,86.24
+CA-2023-01766,2023-12-17,Silicone Baking Mat,Home & Kitchen,Manitoba,6,20.37,122.22,73.63
+CA-2023-01725,2023-12-19,A4 Printer Paper 500 sheets,Office Supplies,Quebec,6,12.9,77.4,28.75
+CA-2023-01541,2023-12-20,Planner 2025,Office Supplies,Ontario,5,25.02,125.1,77.77
+CA-2023-01175,2023-12-23,Robot Vacuum,Home & Kitchen,British Columbia,3,336.97,1010.91,263.35
+CA-2023-01079,2023-12-25,Flannel Shirt,Clothing,Ontario,3,49.29,147.87,77.97
+CA-2023-01081,2023-12-26,Trekking Poles,Sports & Outdoors,British Columbia,7,60.06,420.42,218.68
+CA-2023-01555,2023-12-27,Monitor Arm Dual,Office Supplies,Ontario,4,93.84,375.36,141.87
+CA-2023-01329,2023-12-28,Rain Jacket,Clothing,Ontario,1,111.24,111.24,55.03
+CA-2023-01041,2023-12-29,Knife Block Set,Home & Kitchen,Manitoba,1,90.98,90.98,45.51
+CA-2023-01653,2023-12-31,Instant Pot 6Qt,Home & Kitchen,British Columbia,4,128.07,512.28,191.54
+CA-2024-01779,2024-01-03,Hair Dryer Pro,Beauty & Personal Care,Nova Scotia,3,92.64,277.92,130.24
+CA-2024-01360,2024-01-06,Air Fryer XL,Home & Kitchen,Newfoundland,2,95.45,190.9,77.93
+CA-2024-01020,2024-01-06,Yoga Pants,Clothing,Quebec,1,61.62,61.62,33.82
+CA-2024-01351,2024-01-06,Silicone Baking Mat,Home & Kitchen,Ontario,1,19.31,19.31,13.35
+CA-2024-01389,2024-01-07,Yoga Mat Premium,Sports & Outdoors,Quebec,3,39.3,117.9,68.62
+CA-2024-01304,2024-01-07,Flannel Shirt,Clothing,Ontario,3,50.95,152.85,89.94
+CA-2024-01628,2024-01-08,Coffee Maker Deluxe,Home & Kitchen,Ontario,1,80.3,80.3,32.11
+CA-2024-01072,2024-01-09,Ergonomic Chair,Office Supplies,Manitoba,1,418.53,418.53,134.42
+CA-2024-01682,2024-01-09,Sticky Notes Bulk Pack,Office Supplies,British Columbia,2,10.26,20.52,11.52
+CA-2024-01528,2024-01-09,Webcam HD 1080p,Electronics,Ontario,3,76.09,228.27,82.25
+CA-2024-01223,2024-01-10,Smartwatch Series 5,Electronics,Ontario,3,298.87,896.61,258.3
+CA-2024-01219,2024-01-10,Non-Stick Pan Set,Home & Kitchen,Alberta,2,67.9,135.8,57.0
+CA-2024-01388,2024-01-10,Laptop Pro 15,Electronics,British Columbia,2,1207.15,2414.3,391.97
+CA-2024-01312,2024-01-12,Jump Rope Speed,Sports & Outdoors,Newfoundland,2,19.14,38.28,25.86
+CA-2024-01436,2024-01-12,Camping Tent 4-Person,Sports & Outdoors,Nova Scotia,2,259.19,518.38,184.27
+CA-2024-01362,2024-01-13,French Press 1L,Home & Kitchen,Ontario,1,30.76,30.76,16.7
+CA-2024-01398,2024-01-13,Running Shoes,Clothing,New Brunswick,4,119.42,477.68,235.87
+CA-2024-01710,2024-01-14,Laptop Pro 15,Electronics,Ontario,2,1211.23,2422.46,393.32
+CA-2024-01061,2024-01-14,Thermal Socks 3-Pack,Clothing,Alberta,1,25.11,25.11,16.95
+CA-2024-01379,2024-01-15,Air Fryer XL,Home & Kitchen,Ontario,3,96.16,288.48,101.4
+CA-2024-01739,2024-01-17,Knife Block Set,Home & Kitchen,Ontario,3,94.14,282.42,138.09
+CA-2024-01657,2024-01-17,Yoga Mat Premium,Sports & Outdoors,British Columbia,2,38.9,77.8,48.17
+CA-2024-01255,2024-01-17,Jade Roller and Gua Sha,Beauty & Personal Care,Ontario,3,30.0,90.0,56.86
+CA-2024-01733,2024-01-18,Mechanical Pencil Set,Office Supplies,Alberta,1,14.82,14.82,8.34
+CA-2024-01782,2024-01-20,A4 Printer Paper 500 sheets,Office Supplies,Alberta,4,12.76,51.04,20.32
+CA-2024-01465,2024-01-21,USB-C Hub 7-Port,Electronics,Quebec,1,38.72,38.72,19.46
+CA-2024-01048,2024-01-24,Smartwatch Series 5,Electronics,Ontario,3,305.32,915.96,248.22
+CA-2024-01402,2024-01-25,4K Monitor 27in,Electronics,Ontario,1,457.13,457.13,100.53
+CA-2024-01200,2024-01-25,Planner 2025,Office Supplies,Manitoba,1,24.17,24.17,15.65
+CA-2024-01078,2024-01-27,Planner 2025,Office Supplies,Ontario,3,25.48,76.44,47.72
+CA-2024-01665,2024-01-28,4K Monitor 27in,Electronics,British Columbia,3,471.45,1414.35,286.93
+CA-2024-01109,2024-01-28,Camping Tent 4-Person,Sports & Outdoors,Ontario,2,261.03,522.06,193.86
+CA-2024-01772,2024-01-28,USB-C Hub 7-Port,Electronics,Ontario,1,41.0,41.0,21.6
+CA-2024-01291,2024-01-29,French Press 1L,Home & Kitchen,Nova Scotia,1,29.36,29.36,17.11
+CA-2024-01320,2024-01-31,Sticky Notes Bulk Pack,Office Supplies,Ontario,1,9.97,9.97,5.62
+CA-2024-01714,2024-02-01,Collagen Supplements,Beauty & Personal Care,New Brunswick,2,33.28,66.56,39.31
+CA-2024-01468,2024-02-02,Flannel Shirt,Clothing,Ontario,1,47.71,47.71,26.94
+CA-2024-01558,2024-02-02,Coffee Maker Deluxe,Home & Kitchen,British Columbia,3,83.09,249.27,102.62
+CA-2024-01517,2024-02-02,Jade Roller and Gua Sha,Beauty & Personal Care,Saskatchewan,1,30.35,30.35,19.38
+CA-2024-01111,2024-02-03,Monitor Arm Dual,Office Supplies,Nova Scotia,1,93.09,93.09,33.69
+CA-2024-01512,2024-02-03,Running Shoes,Clothing,Ontario,1,118.4,118.4,51.92
+CA-2024-01113,2024-02-04,Label Maker,Office Supplies,Quebec,4,40.51,162.04,83.65
+CA-2024-01688,2024-02-05,Monitor Arm Dual,Office Supplies,Ontario,3,91.2,273.6,100.05
+CA-2024-01540,2024-02-05,Silicone Baking Mat,Home & Kitchen,British Columbia,1,19.29,19.29,13.13
+CA-2024-01452,2024-02-07,Bamboo Cutting Board Set,Home & Kitchen,Alberta,1,35.41,35.41,19.33
+CA-2024-01412,2024-02-09,Hair Dryer Pro,Beauty & Personal Care,Ontario,2,93.7,187.4,79.45
+CA-2024-01423,2024-02-11,Hair Dryer Pro,Beauty & Personal Care,Nova Scotia,1,89.37,89.37,38.2
+CA-2024-01738,2024-02-11,Yoga Mat Premium,Sports & Outdoors,British Columbia,2,41.93,83.86,46.58
+CA-2024-01721,2024-02-11,Bicycle Helmet,Sports & Outdoors,Quebec,1,82.57,82.57,44.24
+CA-2024-01585,2024-02-12,Rain Jacket,Clothing,Alberta,3,109.97,329.91,160.06
+CA-2024-01526,2024-02-12,A4 Printer Paper 500 sheets,Office Supplies,Alberta,2,12.37,24.74,9.42
+CA-2024-01252,2024-02-13,Air Fryer XL,Home & Kitchen,Ontario,1,104.14,104.14,38.48
+CA-2024-01080,2024-02-13,Running Shoes,Clothing,New Brunswick,2,124.39,248.78,129.28
+CA-2024-01341,2024-02-14,Collagen Supplements,Beauty & Personal Care,Ontario,2,34.54,69.08,39.46
+CA-2024-01280,2024-02-15,Stand Mixer,Home & Kitchen,Manitoba,2,303.99,607.98,173.56
+CA-2024-01155,2024-02-15,Silicone Baking Mat,Home & Kitchen,British Columbia,1,20.18,20.18,12.8
+CA-2024-01393,2024-02-16,Instant Pot 6Qt,Home & Kitchen,Ontario,2,125.67,251.34,81.01
+CA-2024-01458,2024-02-16,French Press 1L,Home & Kitchen,Ontario,1,29.22,29.22,19.03
+CA-2024-01054,2024-02-18,Webcam HD 1080p,Electronics,Ontario,4,80.23,320.92,115.65
+CA-2024-01092,2024-02-20,Instant Pot 6Qt,Home & Kitchen,Ontario,1,133.83,133.83,44.69
+CA-2024-01435,2024-02-20,Bicycle Helmet,Sports & Outdoors,British Columbia,1,83.75,83.75,38.47
+CA-2024-01419,2024-02-21,Water Bottle Insulated,Sports & Outdoors,Quebec,1,36.63,36.63,20.91
+CA-2024-01074,2024-02-21,Wireless Mouse and Keyboard,Office Supplies,Saskatchewan,1,48.34,48.34,22.0
+CA-2024-01649,2024-02-21,Tablet Air 10,Electronics,New Brunswick,1,491.75,491.75,91.93
+CA-2024-01184,2024-02-22,Wireless Earbuds,Electronics,Quebec,1,87.15,87.15,32.83
+CA-2024-01531,2024-02-23,Resistance Band Set,Sports & Outdoors,British Columbia,1,24.88,24.88,16.49
+CA-2024-01703,2024-02-24,Fitness Tracker Band,Sports & Outdoors,Ontario,2,72.24,144.48,54.63
+CA-2024-01664,2024-02-26,Planner 2025,Office Supplies,Ontario,2,25.11,50.22,29.41
+CA-2024-01695,2024-02-28,Stand Mixer,Home & Kitchen,Quebec,2,300.37,600.74,172.78
+CA-2024-01713,2024-02-28,Monitor Arm Dual,Office Supplies,Ontario,1,93.61,93.61,34.2
+CA-2024-01189,2024-02-29,Baseball Cap,Clothing,Ontario,1,28.81,28.81,17.67
+CA-2024-01269,2024-02-29,Baseball Cap,Clothing,Ontario,3,30.49,91.47,53.37
+CA-2024-01723,2024-02-29,Webcam HD 1080p,Electronics,British Columbia,1,78.96,78.96,30.61
+CA-2024-01613,2024-03-01,Stand Mixer,Home & Kitchen,Ontario,3,298.91,896.73,294.41
+CA-2024-01630,2024-03-02,Sticky Notes Bulk Pack,Office Supplies,Ontario,1,10.27,10.27,6.17
+CA-2024-01480,2024-03-03,Flannel Shirt,Clothing,Ontario,2,49.63,99.26,56.97
+CA-2024-01230,2024-03-05,Resistance Band Set,Sports & Outdoors,Manitoba,1,24.36,24.36,15.84
+CA-2024-01761,2024-03-06,Essential Oil Diffuser,Beauty & Personal Care,Quebec,4,50.36,201.44,114.3
+CA-2024-01044,2024-03-08,Portable Charger 20000mAh,Electronics,Ontario,1,48.68,48.68,22.91
+CA-2024-01447,2024-03-09,Running Shoes,Clothing,Quebec,1,123.56,123.56,58.54
+CA-2024-01746,2024-03-09,Sticky Notes Bulk Pack,Office Supplies,Quebec,1,9.93,9.93,5.6
+CA-2024-01101,2024-03-11,Baseball Cap,Clothing,Quebec,4,29.96,119.84,73.91
+CA-2024-01093,2024-03-16,Nail Care Kit,Beauty & Personal Care,British Columbia,3,24.84,74.52,44.35
+CA-2024-01251,2024-03-16,Bamboo Cutting Board Set,Home & Kitchen,Quebec,4,33.73,134.92,69.4
+CA-2024-01538,2024-03-16,Wireless Earbuds,Electronics,Ontario,5,91.42,457.1,197.29
+CA-2024-01701,2024-03-17,Wireless Mouse and Keyboard,Office Supplies,British Columbia,2,52.03,104.06,48.83
+CA-2024-01204,2024-03-17,USB-C Hub 7-Port,Electronics,Quebec,1,38.67,38.67,19.99
+CA-2024-01084,2024-03-20,Denim Jeans,Clothing,Quebec,3,90.69,272.07,123.41
+CA-2024-01202,2024-03-20,Standing Desk Converter,Office Supplies,Quebec,2,240.29,480.58,150.64
+CA-2024-01136,2024-03-22,Monitor Arm Dual,Office Supplies,Ontario,1,85.59,85.59,34.02
+CA-2024-01684,2024-03-23,Reusable Makeup Pads,Beauty & Personal Care,British Columbia,2,20.17,40.34,28.54
+CA-2024-01309,2024-03-24,Tablet Air 10,Electronics,British Columbia,2,522.2,1044.4,207.8
+CA-2024-01296,2024-03-25,Silicone Baking Mat,Home & Kitchen,Ontario,3,19.66,58.98,40.41
+CA-2024-01524,2024-03-26,Toque and Gloves Set,Clothing,Ontario,1,34.53,34.53,19.68
+CA-2024-01589,2024-03-27,Stand Mixer,Home & Kitchen,Ontario,1,287.65,287.65,81.47
+CA-2024-01094,2024-03-28,Bamboo Cutting Board Set,Home & Kitchen,Quebec,1,34.67,34.67,17.82
+CA-2024-01442,2024-03-28,4K Monitor 27in,Electronics,British Columbia,3,472.46,1417.38,283.65
+CA-2024-01045,2024-03-29,Jade Roller and Gua Sha,Beauty & Personal Care,Ontario,4,29.59,118.36,75.33
+CA-2024-01310,2024-03-30,Water Bottle Insulated,Sports & Outdoors,Ontario,1,34.36,34.36,21.97
+CA-2024-01513,2024-03-31,Wool Sweater,Clothing,Ontario,1,76.2,76.2,36.73
+CA-2024-01105,2024-04-01,Planner 2025,Office Supplies,Quebec,1,25.39,25.39,14.21
+CA-2024-01143,2024-04-03,Vitamin C Serum,Beauty & Personal Care,Ontario,3,47.1,141.3,92.27
+CA-2024-01450,2024-04-04,Label Maker,Office Supplies,Quebec,5,39.54,197.7,93.92
+CA-2024-01533,2024-04-04,Planner 2025,Office Supplies,British Columbia,3,25.58,76.74,45.82
+CA-2024-01469,2024-04-05,Standing Desk Converter,Office Supplies,Quebec,2,261.27,522.54,170.61
+CA-2024-01292,2024-04-05,Monitor Arm Dual,Office Supplies,British Columbia,2,90.59,181.18,72.12
+CA-2024-01561,2024-04-06,Ski Goggles Pro,Sports & Outdoors,Nova Scotia,3,93.07,279.21,140.15
+CA-2024-01035,2024-04-07,4K Monitor 27in,Electronics,Ontario,1,464.3,464.3,109.52
+CA-2024-01650,2024-04-07,Wool Sweater,Clothing,Alberta,1,76.8,76.8,37.86
+CA-2024-01618,2024-04-09,Hiking Backpack 50L,Sports & Outdoors,Ontario,1,150.64,150.64,62.12
+CA-2024-01624,2024-04-11,Instant Pot 6Qt,Home & Kitchen,Quebec,4,125.63,502.52,169.91
+CA-2024-01543,2024-04-11,Jade Roller and Gua Sha,Beauty & Personal Care,Quebec,3,31.36,94.08,61.1
+CA-2024-01777,2024-04-11,Nail Care Kit,Beauty & Personal Care,Quebec,3,25.76,77.28,54.73
+CA-2024-01795,2024-04-12,A4 Printer Paper 500 sheets,Office Supplies,Ontario,1,12.66,12.66,5.31
+CA-2024-01566,2024-04-13,Water Bottle Insulated,Sports & Outdoors,Quebec,1,35.31,35.31,21.22
+CA-2024-01522,2024-04-13,Smartphone X12,Electronics,Ontario,3,882.55,2647.65,406.99
+CA-2024-01337,2024-04-13,4K Monitor 27in,Electronics,Ontario,1,431.61,431.61,102.12
+CA-2024-01058,2024-04-13,Running Shoes,Clothing,Ontario,4,121.69,486.76,214.21
+CA-2024-01407,2024-04-15,Sticky Notes Bulk Pack,Office Supplies,Quebec,1,10.23,10.23,5.54
+CA-2024-01483,2024-04-16,Tablet Air 10,Electronics,Ontario,5,479.27,2396.35,517.05
+CA-2024-01289,2024-04-17,Instant Pot 6Qt,Home & Kitchen,Quebec,2,125.65,251.3,92.14
+CA-2024-01445,2024-04-18,Bicycle Helmet,Sports & Outdoors,British Columbia,3,83.02,249.06,122.14
+CA-2024-01548,2024-04-18,Rain Jacket,Clothing,British Columbia,2,111.36,222.72,115.25
+CA-2024-01014,2024-04-18,Baseball Cap,Clothing,Ontario,3,28.76,86.28,50.24
+CA-2024-01636,2024-04-20,Thermal Socks 3-Pack,Clothing,Prince Edward Island,1,24.2,24.2,16.97
+CA-2024-01285,2024-04-20,Nail Care Kit,Beauty & Personal Care,Quebec,3,25.37,76.11,52.73
+CA-2024-01747,2024-04-22,Baseball Cap,Clothing,Alberta,3,29.96,89.88,54.63
+CA-2024-01477,2024-04-22,Portable Charger 20000mAh,Electronics,Alberta,2,47.61,95.22,44.07
+CA-2024-01365,2024-04-22,Ski Goggles Pro,Sports & Outdoors,Ontario,4,87.95,351.8,185.65
+CA-2024-01163,2024-04-26,Flannel Shirt,Clothing,Ontario,3,50.09,150.27,87.15
+CA-2024-01173,2024-04-26,Knife Block Set,Home & Kitchen,Saskatchewan,1,89.92,89.92,43.42
+CA-2024-01332,2024-04-26,Smartwatch Series 5,Electronics,Newfoundland,2,308.38,616.76,179.48
+CA-2024-01438,2024-04-27,Beard Trimmer Kit,Beauty & Personal Care,Alberta,4,59.97,239.88,117.86
+CA-2024-01339,2024-04-29,Flannel Shirt,Clothing,Ontario,1,51.8,51.8,30.25
+CA-2024-01040,2024-04-29,Beard Trimmer Kit,Beauty & Personal Care,Ontario,2,58.7,117.4,51.13
+CA-2024-01394,2024-04-30,Coffee Maker Deluxe,Home & Kitchen,British Columbia,5,76.24,381.2,165.78
+CA-2024-01744,2024-04-30,Wireless Mouse and Keyboard,Office Supplies,British Columbia,1,48.84,48.84,24.03
+CA-2024-01500,2024-05-01,Running Shoes,Clothing,British Columbia,2,115.04,230.08,120.09
+CA-2024-01431,2024-05-03,Flannel Shirt,Clothing,Ontario,3,47.7,143.1,73.17
+CA-2024-01052,2024-05-03,French Press 1L,Home & Kitchen,Ontario,4,31.26,125.04,80.69
+CA-2024-01047,2024-05-07,Rain Jacket,Clothing,Saskatchewan,2,108.02,216.04,107.32
+CA-2024-01750,2024-05-08,Smartphone X12,Electronics,British Columbia,4,875.49,3501.96,574.04
+CA-2024-01220,2024-05-08,A4 Printer Paper 500 sheets,Office Supplies,Alberta,2,13.2,26.4,10.61
+CA-2024-01377,2024-05-10,Robot Vacuum,Home & Kitchen,British Columbia,2,359.13,718.26,206.19
+CA-2024-01031,2024-05-12,Jade Roller and Gua Sha,Beauty & Personal Care,Alberta,1,29.36,29.36,16.97
+CA-2024-01115,2024-05-12,Tablet Air 10,Electronics,British Columbia,3,512.52,1537.56,326.38
+CA-2024-01142,2024-05-15,Camping Tent 4-Person,Sports & Outdoors,British Columbia,3,239.34,718.02,275.79
+CA-2024-01484,2024-05-15,USB-C Hub 7-Port,Electronics,Prince Edward Island,1,38.9,38.9,18.89
+CA-2024-01564,2024-05-15,Webcam HD 1080p,Electronics,Ontario,2,82.53,165.06,59.13
+CA-2024-01231,2024-05-16,Bicycle Helmet,Sports & Outdoors,Ontario,2,76.26,152.52,77.33
+CA-2024-01705,2024-05-17,Tablet Air 10,Electronics,Ontario,1,505.18,505.18,104.81
+CA-2024-01246,2024-05-17,Reusable Makeup Pads,Beauty & Personal Care,Ontario,1,20.17,20.17,13.44
+CA-2024-01607,2024-05-21,Bamboo Cutting Board Set,Home & Kitchen,Quebec,4,33.47,133.88,73.45
+CA-2024-01195,2024-05-22,Wireless Mouse and Keyboard,Office Supplies,Quebec,5,50.42,252.1,119.01
+CA-2024-01661,2024-05-23,Smartwatch Series 5,Electronics,Ontario,1,308.64,308.64,95.65
+CA-2024-01620,2024-05-23,Mechanical Pencil Set,Office Supplies,Quebec,2,14.93,29.86,18.19
+CA-2024-01342,2024-05-23,Ski Goggles Pro,Sports & Outdoors,Saskatchewan,4,86.22,344.88,156.28
+CA-2024-01384,2024-05-24,Smartwatch Series 5,Electronics,Quebec,1,302.99,302.99,87.11
+CA-2024-01789,2024-05-24,4K Monitor 27in,Electronics,Alberta,4,452.35,1809.4,399.67
+CA-2024-01383,2024-05-25,Planner 2025,Office Supplies,Quebec,2,23.77,47.54,26.08
+CA-2024-01327,2024-05-26,Hiking Backpack 50L,Sports & Outdoors,British Columbia,4,145.76,583.04,285.98
+CA-2024-01026,2024-05-27,Jade Roller and Gua Sha,Beauty & Personal Care,Saskatchewan,2,30.8,61.6,38.14
+CA-2024-01764,2024-05-27,Smartwatch Series 5,Electronics,Quebec,3,303.79,911.37,296.73
+CA-2024-01491,2024-05-29,Collagen Supplements,Beauty & Personal Care,Alberta,1,33.85,33.85,21.08
+CA-2024-01295,2024-05-31,Hiking Backpack 50L,Sports & Outdoors,Ontario,4,151.42,605.68,248.1
+CA-2024-01426,2024-05-31,Bamboo Cutting Board Set,Home & Kitchen,Alberta,2,36.19,72.38,42.24
+CA-2024-01132,2024-06-02,Hiking Backpack 50L,Sports & Outdoors,Alberta,2,154.68,309.36,151.66
+CA-2024-01534,2024-06-02,Label Maker,Office Supplies,Quebec,2,39.83,79.66,40.42
+CA-2024-01331,2024-06-03,Jade Roller and Gua Sha,Beauty & Personal Care,Quebec,3,29.18,87.54,50.76
+CA-2024-01188,2024-06-04,Hair Dryer Pro,Beauty & Personal Care,Manitoba,2,90.1,180.2,81.61
+CA-2024-01397,2024-06-05,Silicone Baking Mat,Home & Kitchen,Ontario,1,19.67,19.67,13.59
+CA-2024-01186,2024-06-05,Collagen Supplements,Beauty & Personal Care,Alberta,2,34.86,69.72,43.9
+CA-2024-01788,2024-06-07,Vitamin C Serum,Beauty & Personal Care,Ontario,1,46.44,46.44,32.02
+CA-2024-01615,2024-06-07,Wireless Mouse and Keyboard,Office Supplies,Quebec,4,48.62,194.48,83.16
+CA-2024-01243,2024-06-09,Water Bottle Insulated,Sports & Outdoors,Quebec,4,35.26,141.04,86.43
+CA-2024-01547,2024-06-12,Mechanical Keyboard,Electronics,Ontario,3,143.72,431.16,165.03
+CA-2024-01180,2024-06-14,Thermal Socks 3-Pack,Clothing,British Columbia,1,24.26,24.26,15.34
+CA-2024-01355,2024-06-14,French Press 1L,Home & Kitchen,Ontario,3,30.83,92.49,51.13
+CA-2024-01539,2024-06-15,Jump Rope Speed,Sports & Outdoors,Ontario,2,20.26,40.52,26.94
+CA-2024-01594,2024-06-15,Hiking Backpack 50L,Sports & Outdoors,Ontario,3,145.26,435.78,190.7
+CA-2024-01642,2024-06-16,Robot Vacuum,Home & Kitchen,Quebec,1,338.17,338.17,85.46
+CA-2024-01056,2024-06-19,Wool Sweater,Clothing,Ontario,2,78.7,157.4,79.38
+CA-2024-01330,2024-06-20,Standing Desk Converter,Office Supplies,Nova Scotia,4,252.68,1010.72,324.25
+CA-2024-01485,2024-06-20,Wireless Earbuds,Electronics,Nova Scotia,1,86.12,86.12,34.58
+CA-2024-01464,2024-06-21,Rain Jacket,Clothing,Quebec,2,106.48,212.96,116.96
+CA-2024-01149,2024-06-21,Yoga Mat Premium,Sports & Outdoors,Alberta,2,40.78,81.56,47.65
+CA-2024-01325,2024-06-24,Non-Stick Pan Set,Home & Kitchen,Ontario,1,66.79,66.79,27.16
+CA-2024-01499,2024-06-24,Desk Organizer Set,Office Supplies,Ontario,4,28.6,114.4,63.74
+CA-2024-01023,2024-06-25,Baseball Cap,Clothing,Manitoba,1,29.42,29.42,17.6
+CA-2024-01490,2024-06-26,Jade Roller and Gua Sha,Beauty & Personal Care,New Brunswick,1,30.18,30.18,20.42
+CA-2024-01145,2024-06-27,Baseball Cap,Clothing,Ontario,4,30.24,120.96,81.01
+CA-2024-01249,2024-06-27,Baseball Cap,Clothing,British Columbia,1,29.53,29.53,17.75
+CA-2024-01282,2024-06-27,Robot Vacuum,Home & Kitchen,Quebec,1,338.5,338.5,90.46
+CA-2024-01614,2024-07-04,Bicycle Helmet,Sports & Outdoors,Ontario,1,76.9,76.9,35.77
+CA-2024-01229,2024-07-04,Portable Charger 20000mAh,Electronics,Quebec,4,51.96,207.84,98.93
+CA-2024-01028,2024-07-06,Mechanical Pencil Set,Office Supplies,Saskatchewan,4,14.71,58.84,36.54
+CA-2024-01051,2024-07-09,Tablet Air 10,Electronics,Ontario,4,521.83,2087.32,387.2
+CA-2024-01677,2024-07-09,Thermal Socks 3-Pack,Clothing,Ontario,1,23.94,23.94,14.75
+CA-2024-01568,2024-07-09,Ergonomic Chair,Office Supplies,Alberta,3,405.44,1216.32,383.95
+CA-2024-01501,2024-07-10,Hiking Backpack 50L,Sports & Outdoors,Ontario,1,150.8,150.8,65.22
+CA-2024-01192,2024-07-10,Denim Jeans,Clothing,Manitoba,1,86.57,86.57,46.67
+CA-2024-01335,2024-07-13,Yoga Pants,Clothing,Alberta,3,61.88,185.64,105.25
+CA-2024-01569,2024-07-13,Rain Jacket,Clothing,Ontario,1,106.25,106.25,55.88
+CA-2024-01637,2024-07-13,Beard Trimmer Kit,Beauty & Personal Care,Ontario,3,60.92,182.76,81.62
+CA-2024-01785,2024-07-14,Yoga Pants,Clothing,Ontario,1,57.73,57.73,37.33
+CA-2024-01791,2024-07-15,Bamboo Cutting Board Set,Home & Kitchen,British Columbia,3,34.24,102.72,52.36
+CA-2024-01177,2024-07-17,Wireless Earbuds,Electronics,Ontario,2,93.56,187.12,74.46
+CA-2024-01390,2024-07-17,Toque and Gloves Set,Clothing,British Columbia,1,33.36,33.36,17.72
+CA-2024-01359,2024-07-17,Non-Stick Pan Set,Home & Kitchen,Alberta,1,66.96,66.96,30.63
+CA-2024-01655,2024-07-17,Thermal Socks 3-Pack,Clothing,Ontario,1,25.43,25.43,15.95
+CA-2024-01475,2024-07-19,Wool Sweater,Clothing,Quebec,4,80.68,322.72,156.67
+CA-2024-01162,2024-07-19,Laptop Pro 15,Electronics,Quebec,3,1153.62,3460.86,644.33
+CA-2024-01509,2024-07-20,Label Maker,Office Supplies,Ontario,4,38.52,154.08,79.31
+CA-2024-01629,2024-07-20,Collagen Supplements,Beauty & Personal Care,Ontario,1,33.61,33.61,20.8
+CA-2024-01090,2024-07-21,Smartwatch Series 5,Electronics,British Columbia,3,301.21,903.63,278.54
+CA-2024-01560,2024-07-22,Smartphone X12,Electronics,Ontario,2,922.94,1845.88,274.7
+CA-2024-01463,2024-07-23,Robot Vacuum,Home & Kitchen,Nova Scotia,4,357.56,1430.24,382.26
+CA-2024-01141,2024-07-23,4K Monitor 27in,Electronics,Ontario,3,428.04,1284.12,309.06
+CA-2024-01462,2024-07-24,Wireless Mouse and Keyboard,Office Supplies,British Columbia,3,49.05,147.15,67.68
+CA-2024-01392,2024-07-25,Wireless Mouse and Keyboard,Office Supplies,Ontario,5,51.49,257.45,108.9
+CA-2024-01759,2024-07-26,Hair Dryer Pro,Beauty & Personal Care,Nova Scotia,3,90.69,272.07,131.38
+CA-2024-01749,2024-07-28,Jump Rope Speed,Sports & Outdoors,Ontario,1,19.78,19.78,11.67
+CA-2024-01467,2024-07-29,Stand Mixer,Home & Kitchen,Quebec,1,313.88,313.88,93.85
+CA-2024-01256,2024-07-29,Running Shoes,Clothing,Quebec,3,116.51,349.53,181.13
+CA-2024-01059,2024-07-30,Standing Desk Converter,Office Supplies,Quebec,4,241.53,966.12,333.8
+CA-2024-01125,2024-07-31,Planner 2025,Office Supplies,British Columbia,1,25.72,25.72,16.33
+CA-2024-01440,2024-07-31,USB-C Hub 7-Port,Electronics,Saskatchewan,2,38.85,77.7,40.08
+CA-2024-01668,2024-08-02,Stand Mixer,Home & Kitchen,Ontario,1,307.61,307.61,97.91
+CA-2024-01735,2024-08-05,4K Monitor 27in,Electronics,Manitoba,1,461.52,461.52,100.69
+CA-2024-01138,2024-08-06,Trekking Poles,Sports & Outdoors,Ontario,3,61.47,184.41,97.49
+CA-2024-01481,2024-08-06,Planner 2025,Office Supplies,Quebec,3,25.47,76.41,50.35
+CA-2024-01631,2024-08-08,Baseball Cap,Clothing,British Columbia,1,29.1,29.1,18.13
+CA-2024-01518,2024-08-08,Stand Mixer,Home & Kitchen,Ontario,2,286.74,573.48,189.07
+CA-2024-01193,2024-08-08,Stand Mixer,Home & Kitchen,Ontario,2,302.8,605.6,188.19
+CA-2024-01742,2024-08-08,Beard Trimmer Kit,Beauty & Personal Care,Alberta,2,59.63,119.26,54.98
+CA-2024-01374,2024-08-08,Instant Pot 6Qt,Home & Kitchen,Quebec,3,134.73,404.19,140.71
+CA-2024-01726,2024-08-08,Hiking Backpack 50L,Sports & Outdoors,Ontario,3,144.81,434.43,176.94
+CA-2024-01715,2024-08-09,Planner 2025,Office Supplies,Ontario,3,24.48,73.44,43.94
+CA-2024-01441,2024-08-09,Coffee Maker Deluxe,Home & Kitchen,Ontario,4,79.14,316.56,130.45
+CA-2024-01567,2024-08-09,USB-C Hub 7-Port,Electronics,Alberta,3,39.18,117.54,59.53
+CA-2024-01260,2024-08-10,Rain Jacket,Clothing,Alberta,3,108.9,326.7,175.22
+CA-2024-01153,2024-08-10,Thermal Socks 3-Pack,Clothing,Quebec,2,23.85,47.7,28.07
+CA-2024-01793,2024-08-10,Resistance Band Set,Sports & Outdoors,Nova Scotia,4,23.74,94.96,59.01
+CA-2024-01353,2024-08-10,Tablet Air 10,Electronics,Quebec,3,505.84,1517.52,332.71
+CA-2024-01364,2024-08-11,Tablet Air 10,Electronics,British Columbia,4,509.15,2036.6,402.91
+CA-2024-01527,2024-08-12,Essential Oil Diffuser,Beauty & Personal Care,Quebec,2,51.29,102.58,49.47
+CA-2024-01673,2024-08-12,Label Maker,Office Supplies,Quebec,2,38.04,76.08,36.29
+CA-2024-01112,2024-08-12,Instant Pot 6Qt,Home & Kitchen,Nova Scotia,2,125.03,250.06,90.96
+CA-2024-01770,2024-08-13,Reusable Makeup Pads,Beauty & Personal Care,Alberta,1,19.58,19.58,12.02
+CA-2024-01258,2024-08-14,Coffee Maker Deluxe,Home & Kitchen,British Columbia,1,80.51,80.51,29.41
+CA-2024-01371,2024-08-17,Webcam HD 1080p,Electronics,British Columbia,4,79.17,316.68,114.9
+CA-2024-01643,2024-08-17,Mechanical Keyboard,Electronics,British Columbia,4,150.89,603.56,212.4
+CA-2024-01763,2024-08-17,Standing Desk Converter,Office Supplies,Quebec,1,258.66,258.66,89.28
+CA-2024-01334,2024-08-18,Essential Oil Diffuser,Beauty & Personal Care,Ontario,3,50.97,152.91,74.01
+CA-2024-01071,2024-08-19,Trekking Poles,Sports & Outdoors,Ontario,2,62.48,124.96,63.29
+CA-2024-01433,2024-08-19,Electric Toothbrush,Beauty & Personal Care,Ontario,2,69.91,139.82,72.24
+CA-2024-01755,2024-08-20,Nail Care Kit,Beauty & Personal Care,Alberta,2,24.9,49.8,35.48
+CA-2024-01401,2024-08-20,French Press 1L,Home & Kitchen,British Columbia,4,31.42,125.68,72.95
+CA-2024-01748,2024-08-21,USB-C Hub 7-Port,Electronics,Prince Edward Island,3,40.47,121.41,57.08
+CA-2024-01174,2024-08-22,Knife Block Set,Home & Kitchen,New Brunswick,2,86.17,172.34,79.77
+CA-2024-01740,2024-08-23,Ski Goggles Pro,Sports & Outdoors,Ontario,1,90.36,90.36,40.37
+CA-2024-01683,2024-08-23,Smartphone X12,Electronics,Ontario,1,935.32,935.32,138.71
+CA-2024-01681,2024-08-23,Hair Dryer Pro,Beauty & Personal Care,Alberta,4,90.15,360.6,160.01
+CA-2024-01616,2024-08-23,Yoga Mat Premium,Sports & Outdoors,Ontario,3,40.08,120.24,64.37
+CA-2024-01209,2024-08-24,Rain Jacket,Clothing,British Columbia,3,107.67,323.01,173.98
+CA-2024-01036,2024-08-25,Jump Rope Speed,Sports & Outdoors,Ontario,1,19.82,19.82,12.17
+CA-2024-01004,2024-08-26,Winter Parka Jacket,Clothing,Alberta,1,186.27,186.27,102.96
+CA-2024-01602,2024-08-26,Essential Oil Diffuser,Beauty & Personal Care,New Brunswick,2,51.25,102.5,54.97
+CA-2024-01781,2024-08-26,Air Fryer XL,Home & Kitchen,Quebec,1,103.02,103.02,42.51
+CA-2024-01675,2024-08-28,Tablet Air 10,Electronics,Nova Scotia,3,512.15,1536.45,279.52
+CA-2024-01238,2024-09-02,Mechanical Keyboard,Electronics,Newfoundland,3,149.42,448.26,170.93
+CA-2024-01022,2024-09-02,Smartwatch Series 5,Electronics,British Columbia,3,294.92,884.76,242.26
+CA-2024-01575,2024-09-03,Robot Vacuum,Home & Kitchen,New Brunswick,3,343.93,1031.79,268.61
+CA-2024-01554,2024-09-03,Stand Mixer,Home & Kitchen,British Columbia,3,288.83,866.49,251.54
+CA-2024-01386,2024-09-03,Planner 2025,Office Supplies,Ontario,1,24.35,24.35,16.03
+CA-2024-01457,2024-09-04,Hiking Backpack 50L,Sports & Outdoors,Ontario,2,154.68,309.36,145.29
+CA-2024-01516,2024-09-04,Collagen Supplements,Beauty & Personal Care,Ontario,3,35.48,106.44,60.24
+CA-2024-01604,2024-09-06,Skincare Gift Set,Beauty & Personal Care,Alberta,1,78.08,78.08,40.77
+CA-2024-01114,2024-09-09,Planner 2025,Office Supplies,Ontario,4,24.45,97.8,54.89
+CA-2024-01525,2024-09-09,Desk Organizer Set,Office Supplies,Quebec,1,30.97,30.97,18.8
+CA-2024-01007,2024-09-10,Winter Parka Jacket,Clothing,British Columbia,4,189.16,756.64,439.89
+CA-2024-01293,2024-09-11,Coffee Maker Deluxe,Home & Kitchen,Nova Scotia,4,81.3,325.2,141.44
+CA-2024-01507,2024-09-11,Nail Care Kit,Beauty & Personal Care,Quebec,3,24.17,72.51,48.97
+CA-2024-01033,2024-09-13,Bamboo Cutting Board Set,Home & Kitchen,Saskatchewan,2,36.36,72.72,40.31
+CA-2024-01013,2024-09-15,Fitness Tracker Band,Sports & Outdoors,British Columbia,1,70.32,70.32,27.67
+CA-2024-01408,2024-09-16,Bamboo Cutting Board Set,Home & Kitchen,Ontario,2,36.7,73.4,36.66
+CA-2024-01098,2024-09-17,Standing Desk Converter,Office Supplies,Quebec,5,247.98,1239.9,376.75
+CA-2024-01062,2024-09-18,Mechanical Pencil Set,Office Supplies,Ontario,4,15.31,61.24,35.97
+CA-2024-01104,2024-09-19,Jade Roller and Gua Sha,Beauty & Personal Care,Quebec,5,30.0,150.0,99.63
+CA-2024-01261,2024-09-20,Fitness Tracker Band,Sports & Outdoors,Ontario,3,67.58,202.74,79.73
+CA-2024-01663,2024-09-20,Camping Tent 4-Person,Sports & Outdoors,British Columbia,3,240.27,720.81,271.01
+CA-2024-01370,2024-09-21,French Press 1L,Home & Kitchen,British Columbia,4,29.75,119.0,73.38
+CA-2024-01556,2024-09-21,Resistance Band Set,Sports & Outdoors,Ontario,1,24.84,24.84,15.75
+CA-2024-01347,2024-09-21,A4 Printer Paper 500 sheets,Office Supplies,British Columbia,1,13.38,13.38,5.52
+CA-2024-01135,2024-09-22,Jade Roller and Gua Sha,Beauty & Personal Care,Alberta,3,29.76,89.28,59.85
+CA-2024-01396,2024-09-23,Skincare Gift Set,Beauty & Personal Care,British Columbia,4,81.7,326.8,190.59
+CA-2024-01201,2024-09-24,Smartphone X12,Electronics,Prince Edward Island,1,862.21,862.21,129.97
+CA-2024-01493,2024-09-26,Robot Vacuum,Home & Kitchen,Ontario,2,358.96,717.92,194.89
+CA-2024-01799,2024-09-28,Running Shoes,Clothing,Quebec,2,118.52,237.04,124.34
+CA-2024-01787,2024-09-29,Resistance Band Set,Sports & Outdoors,Quebec,1,23.92,23.92,15.37
+CA-2024-01161,2024-10-02,Running Shoes,Clothing,Ontario,1,116.73,116.73,57.95
+CA-2024-01165,2024-10-02,Camping Tent 4-Person,Sports & Outdoors,Quebec,5,259.41,1297.05,483.36
+CA-2024-01774,2024-10-03,Beard Trimmer Kit,Beauty & Personal Care,British Columbia,3,57.52,172.56,82.62
+CA-2024-01009,2024-10-05,Ski Goggles Pro,Sports & Outdoors,British Columbia,1,90.96,90.96,40.78
+CA-2024-01216,2024-10-05,Laptop Pro 15,Electronics,Ontario,4,1252.59,5010.36,844.37
+CA-2024-01600,2024-10-05,Collagen Supplements,Beauty & Personal Care,British Columbia,3,34.77,104.31,65.46
+CA-2024-01298,2024-10-08,Yoga Mat Premium,Sports & Outdoors,Ontario,4,40.74,162.96,93.28
+CA-2024-01580,2024-10-09,Rain Jacket,Clothing,Quebec,1,113.23,113.23,55.13
+CA-2024-01573,2024-10-09,Silicone Baking Mat,Home & Kitchen,Ontario,2,20.1,40.2,23.54
+CA-2024-01581,2024-10-10,Vitamin C Serum,Beauty & Personal Care,Quebec,3,45.39,136.17,88.17
+CA-2024-01248,2024-10-10,Ski Goggles Pro,Sports & Outdoors,Quebec,4,90.33,361.32,188.0
+CA-2024-01584,2024-10-12,Ski Goggles Pro,Sports & Outdoors,Alberta,5,87.92,439.6,224.73
+CA-2024-01106,2024-10-14,Baseball Cap,Clothing,Quebec,2,28.57,57.14,36.03
+CA-2024-01497,2024-10-14,Mechanical Keyboard,Electronics,Ontario,4,143.83,575.32,211.64
+CA-2024-01207,2024-10-15,Wool Sweater,Clothing,British Columbia,4,78.58,314.32,161.01
+CA-2024-01152,2024-10-15,Planner 2025,Office Supplies,Ontario,1,26.07,26.07,16.79
+CA-2024-01488,2024-10-15,Jump Rope Speed,Sports & Outdoors,Saskatchewan,4,20.98,83.92,56.31
+CA-2024-01000,2024-10-16,Smartphone X12,Electronics,Ontario,2,920.87,1841.74,281.71
+CA-2024-01027,2024-10-16,Bamboo Cutting Board Set,Home & Kitchen,Ontario,2,35.07,70.14,38.02
+CA-2024-01549,2024-10-17,Trekking Poles,Sports & Outdoors,Ontario,4,58.22,232.88,111.93
+CA-2024-01366,2024-10-17,Resistance Band Set,Sports & Outdoors,Quebec,1,24.15,24.15,15.86
+CA-2024-01315,2024-10-18,Robot Vacuum,Home & Kitchen,Quebec,1,343.65,343.65,98.64
+CA-2024-01598,2024-10-18,Wireless Mouse and Keyboard,Office Supplies,Ontario,5,49.78,248.9,111.62
+CA-2024-01235,2024-10-19,Hiking Backpack 50L,Sports & Outdoors,Ontario,2,145.93,291.86,137.17
+CA-2024-01286,2024-10-20,Jump Rope Speed,Sports & Outdoors,Ontario,3,20.19,60.57,40.67
+CA-2024-01498,2024-10-22,Nail Care Kit,Beauty & Personal Care,New Brunswick,1,25.69,25.69,17.4
+CA-2024-01546,2024-10-25,Mechanical Keyboard,Electronics,Saskatchewan,2,146.47,292.94,92.71
+CA-2024-01185,2024-10-25,Planner 2025,Office Supplies,Nova Scotia,3,24.67,74.01,44.27
+CA-2024-01476,2024-10-26,Wool Sweater,Clothing,Quebec,4,77.72,310.88,148.59
+CA-2024-01590,2024-10-27,Wool Sweater,Clothing,Ontario,3,83.98,251.94,142.36
+CA-2024-01199,2024-10-27,Tablet Air 10,Electronics,Alberta,5,487.29,2436.45,454.22
+CA-2024-01421,2024-10-29,Fitness Tracker Band,Sports & Outdoors,Alberta,1,73.28,73.28,30.49
+CA-2024-01123,2024-10-29,Laptop Pro 15,Electronics,Nova Scotia,1,1215.81,1215.81,216.59
+CA-2024-01563,2024-10-30,Knife Block Set,Home & Kitchen,Quebec,4,94.35,377.4,205.21
+CA-2024-01760,2024-11-01,Tablet Air 10,Electronics,Ontario,3,516.37,1549.11,326.21
+CA-2024-01340,2024-11-02,Running Shoes,Clothing,Alberta,5,115.03,575.15,271.02
+CA-2024-01578,2024-11-02,Mechanical Keyboard,Electronics,Ontario,3,148.36,445.08,153.06
+CA-2024-01400,2024-11-02,Nail Care Kit,Beauty & Personal Care,British Columbia,1,25.92,25.92,15.9
+CA-2024-01179,2024-11-04,Planner 2025,Office Supplies,Quebec,2,24.16,48.32,27.71
+CA-2024-01605,2024-11-05,Desk Organizer Set,Office Supplies,Quebec,6,31.21,187.26,103.17
+CA-2024-01095,2024-11-05,USB-C Hub 7-Port,Electronics,British Columbia,6,38.62,231.72,110.07
+CA-2024-01032,2024-11-06,French Press 1L,Home & Kitchen,Ontario,6,30.9,185.4,104.27
+CA-2024-01461,2024-11-07,Stand Mixer,Home & Kitchen,Ontario,1,293.54,293.54,84.67
+CA-2024-01345,2024-11-07,Thermal Socks 3-Pack,Clothing,British Columbia,5,25.8,129.0,81.3
+CA-2024-01510,2024-11-07,Silicone Baking Mat,Home & Kitchen,Ontario,2,20.2,40.4,27.65
+CA-2024-01406,2024-11-09,Stand Mixer,Home & Kitchen,Ontario,2,311.04,622.08,195.1
+CA-2024-01088,2024-11-11,Monitor Arm Dual,Office Supplies,Ontario,1,92.42,92.42,34.87
+CA-2024-01253,2024-11-12,Yoga Pants,Clothing,British Columbia,4,60.47,241.88,148.97
+CA-2024-01686,2024-11-12,Resistance Band Set,Sports & Outdoors,Quebec,3,24.96,74.88,47.84
+CA-2024-01103,2024-11-14,French Press 1L,Home & Kitchen,British Columbia,4,30.4,121.6,66.33
+CA-2024-01077,2024-11-16,Desk Organizer Set,Office Supplies,Ontario,1,28.91,28.91,16.83
+CA-2024-01553,2024-11-17,Mechanical Pencil Set,Office Supplies,New Brunswick,4,15.11,60.44,39.33
+CA-2024-01757,2024-11-18,Wool Sweater,Clothing,Alberta,6,78.28,469.68,229.74
+CA-2024-01172,2024-11-19,Monitor Arm Dual,Office Supplies,Ontario,1,89.62,89.62,39.29
+CA-2024-01042,2024-11-20,Yoga Mat Premium,Sports & Outdoors,Ontario,3,38.57,115.71,66.97
+CA-2024-01626,2024-11-21,Beard Trimmer Kit,Beauty & Personal Care,Alberta,1,62.27,62.27,32.1
+CA-2024-01222,2024-11-23,Collagen Supplements,Beauty & Personal Care,New Brunswick,6,34.78,208.68,122.13
+CA-2024-01091,2024-11-24,Hair Dryer Pro,Beauty & Personal Care,British Columbia,3,92.02,276.06,136.05
+CA-2024-01504,2024-11-24,Sticky Notes Bulk Pack,Office Supplies,Quebec,2,9.87,19.74,11.68
+CA-2024-01743,2024-11-24,Rain Jacket,Clothing,Quebec,1,107.34,107.34,53.42
+CA-2024-01128,2024-11-24,Label Maker,Office Supplies,Quebec,2,38.56,77.12,38.95
+CA-2024-01797,2024-11-24,Running Shoes,Clothing,Ontario,1,124.1,124.1,57.34
+CA-2024-01299,2024-11-25,Non-Stick Pan Set,Home & Kitchen,British Columbia,7,68.22,477.54,228.61
+CA-2024-01352,2024-11-26,Robot Vacuum,Home & Kitchen,Quebec,1,332.71,332.71,89.19
+CA-2024-01024,2024-11-27,Jade Roller and Gua Sha,Beauty & Personal Care,Alberta,4,31.15,124.6,76.82
+CA-2024-01418,2024-11-28,Electric Toothbrush,Beauty & Personal Care,New Brunswick,3,67.64,202.92,99.25
+CA-2024-01753,2024-11-28,Laptop Pro 15,Electronics,British Columbia,3,1154.97,3464.91,660.38
+CA-2024-01073,2024-11-29,Running Shoes,Clothing,Quebec,6,117.52,705.12,330.68
+CA-2024-01206,2024-11-30,Toque and Gloves Set,Clothing,Ontario,4,35.93,143.72,78.14
+CA-2024-01719,2024-11-30,Coffee Maker Deluxe,Home & Kitchen,Alberta,3,81.37,244.11,93.26
+CA-2024-01610,2024-11-30,Portable Charger 20000mAh,Electronics,Nova Scotia,1,52.17,52.17,21.37
+CA-2024-01130,2024-12-01,Yoga Mat Premium,Sports & Outdoors,Alberta,7,38.28,267.96,165.42
+CA-2024-01233,2024-12-03,Denim Jeans,Clothing,Ontario,4,86.49,345.96,184.97
+CA-2024-01213,2024-12-03,Electric Toothbrush,Beauty & Personal Care,Saskatchewan,5,71.81,359.05,182.96
+CA-2024-01066,2024-12-04,Bicycle Helmet,Sports & Outdoors,Quebec,3,83.77,251.31,122.97
+CA-2024-01778,2024-12-04,Sticky Notes Bulk Pack,Office Supplies,Prince Edward Island,4,9.57,38.28,21.06
+CA-2024-01087,2024-12-04,Beard Trimmer Kit,Beauty & Personal Care,Quebec,1,61.93,61.93,28.9
+CA-2024-01741,2024-12-06,Laptop Pro 15,Electronics,Quebec,2,1206.44,2412.88,437.94
+CA-2024-01505,2024-12-06,Jade Roller and Gua Sha,Beauty & Personal Care,Alberta,4,31.09,124.36,81.82
+CA-2024-01410,2024-12-07,Essential Oil Diffuser,Beauty & Personal Care,Quebec,7,49.92,349.44,195.28
+CA-2024-01404,2024-12-08,Baseball Cap,Clothing,Alberta,5,29.09,145.45,93.43
+CA-2024-01728,2024-12-08,Thermal Socks 3-Pack,Clothing,Saskatchewan,3,24.76,74.28,46.46
+CA-2024-01144,2024-12-09,Toque and Gloves Set,Clothing,Quebec,7,34.83,243.81,145.02
+CA-2024-01434,2024-12-10,Running Shoes,Clothing,Quebec,3,116.41,349.23,173.44
+CA-2024-01582,2024-12-12,Sticky Notes Bulk Pack,Office Supplies,Quebec,5,10.07,50.35,28.03
+CA-2024-01415,2024-12-13,Running Shoes,Clothing,British Columbia,7,116.15,813.05,369.78
+CA-2024-01336,2024-12-13,Coffee Maker Deluxe,Home & Kitchen,Alberta,1,80.73,80.73,32.81
+CA-2024-01730,2024-12-13,Camping Tent 4-Person,Sports & Outdoors,Ontario,4,262.19,1048.76,394.86
+CA-2024-01712,2024-12-14,Yoga Mat Premium,Sports & Outdoors,British Columbia,7,40.89,286.23,153.41
+CA-2024-01495,2024-12-14,Running Shoes,Clothing,British Columbia,1,118.78,118.78,53.05
+CA-2024-01005,2024-12-15,Non-Stick Pan Set,Home & Kitchen,Ontario,3,69.51,208.53,89.92
+CA-2024-01182,2024-12-16,Instant Pot 6Qt,Home & Kitchen,New Brunswick,6,134.85,809.1,307.02
+CA-2024-01592,2024-12-17,Collagen Supplements,Beauty & Personal Care,British Columbia,2,33.65,67.3,39.65
+CA-2024-01722,2024-12-18,Fitness Tracker Band,Sports & Outdoors,Alberta,1,68.72,68.72,29.34
+CA-2024-01646,2024-12-18,Sticky Notes Bulk Pack,Office Supplies,Ontario,4,10.2,40.8,21.61
+CA-2024-01227,2024-12-18,Rain Jacket,Clothing,Ontario,1,111.39,111.39,57.09
+CA-2024-01250,2024-12-19,USB-C Hub 7-Port,Electronics,British Columbia,2,38.89,77.78,38.52
+CA-2024-01535,2024-12-19,Mechanical Pencil Set,Office Supplies,British Columbia,1,15.58,15.58,10.54
+CA-2024-01164,2024-12-20,Standing Desk Converter,Office Supplies,British Columbia,4,251.29,1005.16,325.57
+CA-2024-01356,2024-12-21,Silicone Baking Mat,Home & Kitchen,Ontario,5,20.92,104.6,65.84
+CA-2024-01737,2024-12-22,Tablet Air 10,Electronics,Alberta,6,490.69,2944.14,634.57
+CA-2024-01194,2024-12-23,Label Maker,Office Supplies,Quebec,2,38.34,76.68,37.08
+CA-2024-01323,2024-12-23,Silicone Baking Mat,Home & Kitchen,Ontario,2,19.47,38.94,23.34
+CA-2024-01037,2024-12-25,Camping Tent 4-Person,Sports & Outdoors,Ontario,1,240.49,240.49,88.42
+CA-2024-01134,2024-12-25,Mechanical Keyboard,Electronics,Alberta,3,154.15,462.45,163.75
+CA-2024-01685,2024-12-25,Monitor Arm Dual,Office Supplies,Alberta,3,87.63,262.89,105.42
+CA-2024-01086,2024-12-26,French Press 1L,Home & Kitchen,Saskatchewan,7,28.58,200.06,108.93
+CA-2024-01692,2024-12-26,Ski Goggles Pro,Sports & Outdoors,Quebec,3,90.99,272.97,125.28
+CA-2024-01530,2024-12-26,Wool Sweater,Clothing,Alberta,1,76.87,76.87,40.36
+CA-2024-01368,2024-12-27,Baseball Cap,Clothing,Manitoba,1,30.45,30.45,18.02
+CA-2024-01277,2024-12-27,Bicycle Helmet,Sports & Outdoors,Ontario,2,82.1,164.2,76.19
+CA-2024-01316,2024-12-29,Standing Desk Converter,Office Supplies,Ontario,2,243.31,486.62,140.91
+CA-2024-01667,2024-12-31,Baseball Cap,Clothing,Alberta,4,29.33,117.32,77.95
+CA-2024-01511,2024-12-31,Smartphone X12,Electronics,Ontario,3,870.73,2612.19,392.03
+CA-2024-01034,2024-12-31,Denim Jeans,Clothing,Quebec,6,87.54,525.24,258.79
+CA-2024-01756,2024-12-31,Baseball Cap,Clothing,British Columbia,6,30.26,181.56,109.76
