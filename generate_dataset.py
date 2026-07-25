@@ -1,175 +1,162 @@
 """
-Canada Business Sales Dataset Generator
-Generates a realistic retail/e-commerce dataset for Canadian business analytics.
+============================================================
+  Marketing Funnel Dataset Generator — Canada (Realistic)
+  Author  : Senior Data Analyst
+  Purpose : Generate a clean, structured CSV dataset for
+            Marketing Funnel & Conversion Performance Analysis
+============================================================
 """
 
 import pandas as pd
 import numpy as np
 import random
-from datetime import datetime, timedelta
+from datetime import date, timedelta
 
-# ── Seed for reproducibility ──────────────────────────────────────────────────
+# ─── Reproducibility ────────────────────────────────────────
 np.random.seed(42)
 random.seed(42)
 
-# ── Constants ─────────────────────────────────────────────────────────────────
-REGIONS = {
-    "Ontario":             0.35,
-    "Quebec":              0.22,
-    "British Columbia":    0.16,
-    "Alberta":             0.13,
-    "Manitoba":            0.04,
-    "Saskatchewan":        0.03,
-    "Nova Scotia":         0.03,
-    "New Brunswick":       0.02,
-    "Newfoundland":        0.01,
-    "Prince Edward Island":0.01,
+# ─── Configuration ──────────────────────────────────────────
+START_DATE  = date(2024, 1, 1)
+END_DATE    = date(2024, 12, 31)
+NUM_RECORDS = 500          # one row = one campaign-day combination
+
+# ─── Lookup Tables ──────────────────────────────────────────
+TRAFFIC_SOURCES = {
+    "Google Ads"  : {"weight": 0.30, "base_visitors": 800, "lead_rate": (0.08, 0.18), "cust_rate": (0.15, 0.30)},
+    "Facebook Ads": {"weight": 0.25, "base_visitors": 650, "lead_rate": (0.06, 0.14), "cust_rate": (0.12, 0.25)},
+    "Organic SEO" : {"weight": 0.20, "base_visitors": 500, "lead_rate": (0.10, 0.20), "cust_rate": (0.20, 0.35)},
+    "Email"       : {"weight": 0.15, "base_visitors": 300, "lead_rate": (0.14, 0.28), "cust_rate": (0.25, 0.45)},
+    "LinkedIn Ads": {"weight": 0.07, "base_visitors": 200, "lead_rate": (0.09, 0.18), "cust_rate": (0.18, 0.32)},
+    "Referral"    : {"weight": 0.03, "base_visitors": 120, "lead_rate": (0.12, 0.22), "cust_rate": (0.22, 0.40)},
 }
 
-PRODUCTS = {
-    "Electronics": [
-        ("Laptop Pro 15",          1199.99, 0.18),
-        ("Wireless Earbuds",         89.99, 0.40),
-        ("Mechanical Keyboard",      149.99, 0.35),
-        ("4K Monitor 27in",          449.99, 0.22),
-        ("Smartphone X12",           899.99, 0.15),
-        ("Tablet Air 10",            499.99, 0.20),
-        ("Smartwatch Series 5",      299.99, 0.30),
-        ("Portable Charger 20000mAh", 49.99, 0.45),
-        ("USB-C Hub 7-Port",          39.99, 0.50),
-        ("Webcam HD 1080p",           79.99, 0.38),
-    ],
-    "Clothing": [
-        ("Winter Parka Jacket",      189.99, 0.55),
-        ("Running Shoes",             119.99, 0.48),
-        ("Yoga Pants",                 59.99, 0.60),
-        ("Flannel Shirt",              49.99, 0.55),
-        ("Wool Sweater",               79.99, 0.52),
-        ("Denim Jeans",                89.99, 0.50),
-        ("Rain Jacket",               109.99, 0.53),
-        ("Thermal Socks 3-Pack",       24.99, 0.65),
-        ("Baseball Cap",               29.99, 0.62),
-        ("Toque and Gloves Set",       34.99, 0.58),
-    ],
-    "Home & Kitchen": [
-        ("Instant Pot 6Qt",           129.99, 0.35),
-        ("Air Fryer XL",               99.99, 0.38),
-        ("Coffee Maker Deluxe",        79.99, 0.40),
-        ("Bamboo Cutting Board Set",   34.99, 0.55),
-        ("Non-Stick Pan Set",          69.99, 0.45),
-        ("Robot Vacuum",              349.99, 0.28),
-        ("Stand Mixer",               299.99, 0.30),
-        ("Knife Block Set",            89.99, 0.50),
-        ("French Press 1L",            29.99, 0.60),
-        ("Silicone Baking Mat",        19.99, 0.65),
-    ],
-    "Sports & Outdoors": [
-        ("Hiking Backpack 50L",        149.99, 0.45),
-        ("Yoga Mat Premium",            39.99, 0.58),
-        ("Resistance Band Set",         24.99, 0.62),
-        ("Camping Tent 4-Person",      249.99, 0.38),
-        ("Bicycle Helmet",              79.99, 0.50),
-        ("Ski Goggles Pro",             89.99, 0.48),
-        ("Trekking Poles",              59.99, 0.52),
-        ("Water Bottle Insulated",      34.99, 0.60),
-        ("Fitness Tracker Band",        69.99, 0.42),
-        ("Jump Rope Speed",             19.99, 0.65),
-    ],
-    "Beauty & Personal Care": [
-        ("Electric Toothbrush",         69.99, 0.50),
-        ("Vitamin C Serum",             44.99, 0.65),
-        ("Hair Dryer Pro",              89.99, 0.45),
-        ("Beard Trimmer Kit",           59.99, 0.48),
-        ("Skincare Gift Set",           79.99, 0.55),
-        ("Essential Oil Diffuser",      49.99, 0.52),
-        ("Collagen Supplements",        34.99, 0.60),
-        ("Reusable Makeup Pads",        19.99, 0.68),
-        ("Jade Roller and Gua Sha",     29.99, 0.62),
-        ("Nail Care Kit",               24.99, 0.65),
-    ],
-    "Office Supplies": [
-        ("Ergonomic Chair",            399.99, 0.30),
-        ("Standing Desk Converter",    249.99, 0.32),
-        ("Wireless Mouse and Keyboard", 49.99, 0.45),
-        ("Desk Organizer Set",          29.99, 0.58),
-        ("A4 Printer Paper 500 sheets", 12.99, 0.40),
-        ("Sticky Notes Bulk Pack",       9.99, 0.55),
-        ("Label Maker",                 39.99, 0.48),
-        ("Planner 2025",                24.99, 0.60),
-        ("Mechanical Pencil Set",       14.99, 0.62),
-        ("Monitor Arm Dual",           89.99, 0.40),
-    ],
+CAMPAIGNS = [
+    "Summer Sale 2024",
+    "Back to School",
+    "Black Friday",
+    "New Year Promo",
+    "Spring Launch",
+    "Loyalty Rewards",
+    "Brand Awareness",
+    "Product Launch Q2",
+    "Holiday Season",
+    "Retargeting Q3",
+]
+
+DEVICE_TYPES = ["Desktop", "Mobile", "Tablet"]
+DEVICE_WEIGHTS = [0.45, 0.45, 0.10]
+
+CANADIAN_PROVINCES = [
+    "Ontario", "Quebec", "British Columbia",
+    "Alberta", "Manitoba", "Nova Scotia",
+]
+PROVINCE_WEIGHTS = [0.38, 0.23, 0.15, 0.12, 0.07, 0.05]
+
+# Revenue per customer varies by source (in CAD)
+REVENUE_PER_CUSTOMER = {
+    "Google Ads"  : (120, 350),
+    "Facebook Ads": (90,  280),
+    "Organic SEO" : (150, 420),
+    "Email"       : (180, 500),
+    "LinkedIn Ads": (200, 600),
+    "Referral"    : (160, 450),
 }
 
-SEASONAL_DEMAND = {
-    1: 0.75, 2: 0.78, 3: 0.80, 4: 0.88, 5: 0.92, 6: 0.90,
-    7: 0.85, 8: 0.88, 9: 0.92, 10: 1.00, 11: 1.25, 12: 1.40,
-}
+# ─── Date Range ─────────────────────────────────────────────
+all_dates = [START_DATE + timedelta(days=i)
+             for i in range((END_DATE - START_DATE).days + 1)]
 
-START_DATE = datetime(2023, 1, 1)
-END_DATE   = datetime(2024, 12, 31)
+# ─── Row Generator ──────────────────────────────────────────
+rows = []
+sources = list(TRAFFIC_SOURCES.keys())
+source_weights = [TRAFFIC_SOURCES[s]["weight"] for s in sources]
 
-def random_date(start=START_DATE, end=END_DATE):
-    delta = end - start
-    return start + timedelta(days=random.randint(0, delta.days))
+for _ in range(NUM_RECORDS):
+    record_date = random.choice(all_dates)
 
-N_ROWS = 800
-rows   = []
-order_counter = 1000
+    # Seasonality multiplier (higher in Q4)
+    month = record_date.month
+    if month in [11, 12]:
+        season_mult = 1.40
+    elif month in [6, 7, 8]:
+        season_mult = 1.15
+    elif month in [1, 2]:
+        season_mult = 0.80
+    else:
+        season_mult = 1.00
 
-for _ in range(N_ROWS):
-    order_date = random_date()
-    month      = order_date.month
-    demand_m   = SEASONAL_DEMAND[month]
+    # Pick source
+    source = random.choices(sources, weights=source_weights, k=1)[0]
+    cfg    = TRAFFIC_SOURCES[source]
 
-    category = random.choices(
-        list(PRODUCTS.keys()),
-        weights=[0.20, 0.18, 0.17, 0.15, 0.12, 0.18],
-        k=1
-    )[0]
-    product_name, base_price, margin = random.choice(PRODUCTS[category])
+    # Visitors with noise
+    visitors = max(
+        10,
+        int(np.random.normal(cfg["base_visitors"] * season_mult,
+                             cfg["base_visitors"] * 0.25))
+    )
 
-    region = random.choices(
-        list(REGIONS.keys()),
-        weights=list(REGIONS.values()),
-        k=1
-    )[0]
+    # Lead rate — random within source range
+    lead_rate = random.uniform(*cfg["lead_rate"])
+    leads     = max(0, int(visitors * lead_rate * np.random.normal(1, 0.10)))
+    leads     = min(leads, visitors)   # leads ≤ visitors
 
-    base_qty = random.randint(1, 5)
-    qty      = max(1, int(base_qty * demand_m + np.random.normal(0, 0.5)))
+    # Customer rate applied on leads
+    cust_rate  = random.uniform(*cfg["cust_rate"])
+    customers  = max(0, int(leads * cust_rate * np.random.normal(1, 0.12)))
+    customers  = min(customers, leads)  # customers ≤ leads
 
-    unit_price = round(base_price * np.random.uniform(0.95, 1.05), 2)
-    revenue    = round(unit_price * qty, 2)
-    profit     = round(revenue * margin * np.random.uniform(0.90, 1.10), 2)
+    # Revenue
+    rev_low, rev_high = REVENUE_PER_CUSTOMER[source]
+    avg_revenue       = random.uniform(rev_low, rev_high)
+    revenue           = round(customers * avg_revenue * np.random.normal(1, 0.08), 2)
+    revenue           = max(0, revenue)
 
-    order_id = f"CA-{order_date.year}-{str(order_counter).zfill(5)}"
-    order_counter += 1
+    # Cost per click / ad spend (CAD)
+    if "Ads" in source:
+        ad_spend = round(visitors * random.uniform(0.50, 2.50), 2)
+    elif source == "Email":
+        ad_spend = round(visitors * random.uniform(0.05, 0.20), 2)
+    else:
+        ad_spend = round(visitors * random.uniform(0.10, 0.60), 2)
 
     rows.append({
-        "Order_ID":     order_id,
-        "Order_Date":   order_date.strftime("%Y-%m-%d"),
-        "Product_Name": product_name,
-        "Category":     category,
-        "Region":       region,
-        "Quantity":     qty,
-        "Unit_Price":   unit_price,
-        "Revenue":      revenue,
-        "Profit":       profit,
+        "Date"           : record_date.strftime("%Y-%m-%d"),
+        "Traffic_Source" : source,
+        "Campaign_Name"  : random.choice(CAMPAIGNS),
+        "Province"       : random.choices(CANADIAN_PROVINCES, weights=PROVINCE_WEIGHTS, k=1)[0],
+        "Device_Type"    : random.choices(DEVICE_TYPES, weights=DEVICE_WEIGHTS, k=1)[0],
+        "Visitors"       : visitors,
+        "Leads"          : leads,
+        "Customers"      : customers,
+        "Revenue_CAD"    : revenue,
+        "Ad_Spend_CAD"   : ad_spend,
     })
 
-df = pd.DataFrame(rows).sort_values("Order_Date").reset_index(drop=True)
+# ─── Build DataFrame ────────────────────────────────────────
+df = pd.DataFrame(rows)
 
-output_path = r"C:\Users\ASUS\.gemini\antigravity\scratch\canada_sales_project\canada_sales_data.csv"
+# ─── Derived columns (pre-compute for convenience) ──────────
+df["Visitor_to_Lead_Rate"]      = (df["Leads"]     / df["Visitors"]).round(4)
+df["Lead_to_Customer_Rate"]     = (df["Customers"] / df["Leads"].replace(0, np.nan)).round(4).fillna(0)
+df["Overall_Conversion_Rate"]   = (df["Customers"] / df["Visitors"]).round(4)
+df["ROI"]                       = ((df["Revenue_CAD"] - df["Ad_Spend_CAD"]) / df["Ad_Spend_CAD"].replace(0, np.nan)).round(4).fillna(0)
+df["Revenue_per_Customer_CAD"]  = (df["Revenue_CAD"] / df["Customers"].replace(0, np.nan)).round(2).fillna(0)
+
+# ─── Sort ───────────────────────────────────────────────────
+df = df.sort_values("Date").reset_index(drop=True)
+
+# ─── Export ─────────────────────────────────────────────────
+output_path = "marketing_funnel_canada.csv"
 df.to_csv(output_path, index=False)
 
-print(f"Dataset generated: {len(df)} rows x {len(df.columns)} columns")
-print(f"Saved to: {output_path}")
-print(f"\nQuick Preview:")
+print(f"✅  Dataset generated: {output_path}")
+print(f"    Rows    : {len(df):,}")
+print(f"    Columns : {len(df.columns)}")
+print(f"\n--- Preview ---")
 print(df.head(5).to_string(index=False))
-print(f"\nSummary:")
-print(f"  Date Range   : {df['Order_Date'].min()} to {df['Order_Date'].max()}")
-print(f"  Total Revenue: CAD ${df['Revenue'].sum():,.2f}")
-print(f"  Total Profit : CAD ${df['Profit'].sum():,.2f}")
-print(f"  Categories   : {df['Category'].nunique()}")
-print(f"  Products     : {df['Product_Name'].nunique()}")
-print(f"  Regions      : {df['Region'].nunique()}")
+print(f"\n--- Column Dtypes ---")
+print(df.dtypes)
+print(f"\n--- Basic Stats ---")
+print(df[["Visitors","Leads","Customers","Revenue_CAD"]].describe().round(2))

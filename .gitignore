@@ -1,0 +1,169 @@
+# ============================================================
+#  .gitignore — Marketing Funnel & Conversion Analysis
+#  Project Stack: Python + Power BI + CSV
+# ============================================================
+
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+wheels/
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Virtual Environments ─────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# ── Jupyter Notebooks ────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Testing & Coverage ───────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+nosetests.xml
+
+# ── Type Checking ────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# ── Logs & Debugging ─────────────────────────────────────────
+*.log
+*.out
+*.err
+logs/
+log/
+
+# ── Data Files (large/sensitive) ─────────────────────────────
+# Keep the sample CSV but ignore large raw data dumps
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pickle
+*.pkl
+*.h5
+*.hdf5
+# Uncomment below if you want to ignore the CSV too:
+# *.csv
+
+# ── Power BI ─────────────────────────────────────────────────
+# Ignore Power BI cache and lock files
+*.pbix.bak
+*.pbit
+.powerbi/
+DataflowRefreshErrors/
+*.DataflowRefreshErrors
+
+# ── Environment Variables / Secrets ──────────────────────────
+.env
+.env.local
+.env.*.local
+secrets.py
+config_local.py
+credentials.json
+token.json
+*.key
+*.pem
+
+# ── OS Generated Files ───────────────────────────────────────
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ── IDE & Editor Files ───────────────────────────────────────
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Spyder
+.spyderproject.cfg
+.spyproject
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+
+# ── Output / Generated Files ─────────────────────────────────
+# Uncomment if you do NOT want to track generated charts
+# *.png
+# *.jpg
+# *.jpeg
+# *.svg
+# *.pdf
+
+# ── Temporary Files ──────────────────────────────────────────
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+
+# ── Documentation Build ──────────────────────────────────────
+docs/_build/
+site/
+
+# ── Package Managers ─────────────────────────────────────────
+node_modules/
+.npm
+.yarn-integrity
